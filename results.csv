@@ -346,3 +346,8 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-11-27,regular,Los Angeles Lakers,San Antonio Spurs,San Antonio Spurs,0.6347,0.6347,96,99,3,San Antonio Spurs,True,False,San Antonio Spurs,0.6531,True,0.6474
 2026-11-27,regular,Brooklyn Nets,Toronto Raptors,Toronto Raptors,0.7283,0.7283,100,124,24,Toronto Raptors,True,False,Toronto Raptors,0.757,True,0.7431
 2026-11-27,regular,Denver Nuggets,Utah Jazz,Denver Nuggets,0.2951,0.7049,120,107,-13,Denver Nuggets,True,False,Denver Nuggets,0.7811,True,0.3139
+2026-11-28,regular,Brooklyn Nets,Charlotte Hornets,Charlotte Hornets,0.6896,0.6896,118,116,-2,Brooklyn Nets,False,False,Charlotte Hornets,0.6989,False,0.7023
+2026-11-28,regular,Indiana Pacers,Chicago Bulls,Chicago Bulls,0.6619,0.6619,107,108,1,Chicago Bulls,True,False,Chicago Bulls,0.5407,True,0.6721
+2026-11-28,regular,Philadelphia 76ers,Houston Rockets,Houston Rockets,0.8011,0.8011,93,131,38,Houston Rockets,True,False,Houston Rockets,0.8158,True,0.6946
+2026-11-28,regular,Oklahoma City Thunder,Milwaukee Bucks,Oklahoma City Thunder,0.2406,0.7594,111,119,8,Milwaukee Bucks,False,False,Oklahoma City Thunder,0.8148,False,0.2154
+2026-11-28,regular,Orlando Magic,Washington Wizards,Orlando Magic,0.4498,0.5502,116,91,-25,Orlando Magic,True,False,Orlando Magic,0.6039,True,0.4468

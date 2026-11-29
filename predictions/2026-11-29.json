@@ -1,0 +1,226 @@
+[
+  {
+    "logged_at_utc": "2026-11-29T18:42:47.058304+00:00",
+    "game_date": "2026-11-29",
+    "season_type": "regular",
+    "away": "New Orleans Pelicans",
+    "home": "Portland Trail Blazers",
+    "home_elo": 1576.5,
+    "away_elo": 1383.9,
+    "p_home": 0.8094,
+    "pick": "Portland Trail Blazers",
+    "source": "elo",
+    "p_home_no_inj": 0.8217,
+    "inj_home": 16.8,
+    "out_home": [
+      "Damian Lillard",
+      "Ja Morant",
+      "Vit Krejci"
+    ],
+    "inj_away": 4.2,
+    "out_away": [
+      "Dejounte Murray"
+    ],
+    "fav": "Portland Trail Blazers",
+    "fav_ml": -435,
+    "fav_prob": 0.7796
+  },
+  {
+    "logged_at_utc": "2026-11-29T18:42:47.058355+00:00",
+    "game_date": "2026-11-29",
+    "season_type": "regular",
+    "away": "Minnesota Timberwolves",
+    "home": "Sacramento Kings",
+    "home_elo": 1328.4,
+    "away_elo": 1573.4,
+    "p_home": 0.2802,
+    "pick": "Minnesota Timberwolves",
+    "source": "elo",
+    "p_home_no_inj": 0.2252,
+    "inj_away": 45.1,
+    "out_away": [
+      "LaMelo Ball",
+      "Anthony Edwards"
+    ],
+    "fav": "Minnesota Timberwolves",
+    "fav_ml": -360,
+    "fav_prob": 0.7531
+  },
+  {
+    "logged_at_utc": "2026-11-29T18:42:47.058393+00:00",
+    "game_date": "2026-11-29",
+    "season_type": "regular",
+    "away": "Los Angeles Clippers",
+    "home": "Golden State Warriors",
+    "home_elo": 1482.2,
+    "away_elo": 1384.3,
+    "p_home": 0.6778,
+    "pick": "Golden State Warriors",
+    "source": "elo",
+    "p_home_no_inj": 0.7139,
+    "inj_home": 26.4,
+    "out_home": [
+      "Stephen Curry"
+    ],
+    "fav": "Golden State Warriors",
+    "fav_ml": -148,
+    "fav_prob": 0.5759
+  },
+  {
+    "logged_at_utc": "2026-11-29T18:42:47.058427+00:00",
+    "game_date": "2026-11-29",
+    "season_type": "regular",
+    "away": "Denver Nuggets",
+    "home": "Toronto Raptors",
+    "home_elo": 1503.8,
+    "away_elo": 1563.2,
+    "p_home": 0.4448,
+    "pick": "Denver Nuggets",
+    "source": "elo",
+    "p_home_no_inj": 0.474,
+    "inj_home": 18.1,
+    "out_home": [
+      "RJ Barrett",
+      "Kawhi Leonard"
+    ],
+    "fav": "Denver Nuggets",
+    "fav_ml": -148,
+    "fav_prob": 0.5735
+  },
+  {
+    "logged_at_utc": "2026-11-29T18:42:47.058455+00:00",
+    "game_date": "2026-11-29",
+    "season_type": "regular",
+    "away": "Atlanta Hawks",
+    "home": "New York Knicks",
+    "home_elo": 1588.0,
+    "away_elo": 1542.1,
+    "p_home": 0.602,
+    "pick": "New York Knicks",
+    "source": "elo",
+    "p_home_no_inj": 0.6405,
+    "inj_home": 36.0,
+    "out_home": [
+      "OG Anunoby",
+      "Miles McBride",
+      "Andre Drummond"
+    ],
+    "inj_away": 10.7,
+    "out_away": [
+      "CJ McCollum",
+      "Jock Landale"
+    ],
+    "fav": "New York Knicks",
+    "fav_ml": -204,
+    "fav_prob": 0.6447
+  },
+  {
+    "logged_at_utc": "2026-11-29T18:42:47.058481+00:00",
+    "game_date": "2026-11-29",
+    "season_type": "regular",
+    "away": "Miami Heat",
+    "home": "Cleveland Cavaliers",
+    "home_elo": 1540.0,
+    "away_elo": 1540.2,
+    "p_home": 0.5509,
+    "pick": "Cleveland Cavaliers",
+    "source": "elo",
+    "p_home_no_inj": 0.5864,
+    "inj_home": 22.4,
+    "out_home": [
+      "Evan Mobley"
+    ],
+    "fav": "Cleveland Cavaliers",
+    "fav_ml": -110,
+    "fav_prob": 0.5017
+  },
+  {
+    "logged_at_utc": "2026-11-29T18:42:47.058505+00:00",
+    "game_date": "2026-11-29",
+    "season_type": "regular",
+    "away": "Phoenix Suns",
+    "home": "Utah Jazz",
+    "home_elo": 1380.9,
+    "away_elo": 1495.5,
+    "p_home": 0.3668,
+    "pick": "Phoenix Suns",
+    "source": "elo",
+    "p_home_no_inj": 0.3865,
+    "inj_home": 13.0,
+    "out_home": [
+      "Lauri Markkanen",
+      "Jaren Jackson Jr."
+    ],
+    "fav": "Phoenix Suns",
+    "fav_ml": -185,
+    "fav_prob": 0.6259
+  },
+  {
+    "logged_at_utc": "2026-11-29T18:42:47.058528+00:00",
+    "game_date": "2026-11-29",
+    "season_type": "regular",
+    "away": "Boston Celtics",
+    "home": "San Antonio Spurs",
+    "home_elo": 1624.3,
+    "away_elo": 1606.2,
+    "p_home": 0.6211,
+    "pick": "San Antonio Spurs",
+    "source": "elo",
+    "p_home_no_inj": 0.5982,
+    "inj_away": 14.9,
+    "out_away": [
+      "Mitchell Robinson"
+    ],
+    "fav": "San Antonio Spurs",
+    "fav_ml": -180,
+    "fav_prob": 0.6202
+  },
+  {
+    "logged_at_utc": "2026-11-29T18:42:47.058549+00:00",
+    "game_date": "2026-11-29",
+    "season_type": "regular",
+    "away": "Los Angeles Lakers",
+    "home": "Memphis Grizzlies",
+    "home_elo": 1546.7,
+    "away_elo": 1572.6,
+    "p_home": 0.5038,
+    "pick": "Memphis Grizzlies",
+    "source": "elo",
+    "p_home_no_inj": 0.5283,
+    "inj_home": 15.2,
+    "out_home": [
+      "Jerami Grant",
+      "Zach Edey",
+      "Scotty Pippen Jr."
+    ],
+    "fav": "Los Angeles Lakers",
+    "fav_ml": -195,
+    "fav_prob": 0.6374
+  },
+  {
+    "logged_at_utc": "2026-11-29T18:42:47.058571+00:00",
+    "game_date": "2026-11-29",
+    "season_type": "regular",
+    "away": "Orlando Magic",
+    "home": "Detroit Pistons",
+    "home_elo": 1596.9,
+    "away_elo": 1495.7,
+    "p_home": 0.7033,
+    "pick": "Detroit Pistons",
+    "source": "elo",
+    "p_home_no_inj": 0.7706,
+    "inj_home": 57.0,
+    "out_home": [
+      "Cade Cunningham",
+      "Duncan Robinson",
+      "Jalen Duren"
+    ],
+    "inj_away": 3.2,
+    "out_away": [
+      "Paolo Banchero"
+    ],
+    "fav": "Detroit Pistons",
+    "fav_ml": -185,
+    "fav_prob": 0.6275
+  }
+]
