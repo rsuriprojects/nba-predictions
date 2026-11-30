@@ -6,7 +6,8 @@ import pandas as pd, numpy as np
 from nba_source import fetch_preseason
 from odds import favorites_for
 from rosters import roster_z
-from injuries import injury_costs
+from injuries import out_today
+import players
 
 SEASON = int(os.environ.get("SEASON", 2027))
 TEST_DATE = os.environ.get("TEST_DATE")
@@ -70,11 +71,22 @@ def games_on(sched, today):
         return sched
     return sched[sched["date"] == today]
 
-# Fit on 2014-15 to 2022-23 with the Elo and roster settings above.
-W  = np.array([0.8038, 0.0318, 0.0122, -0.0479, 0.1212])
-MU = np.array([0.0, 2.2, 2.05, 0.13, 0.23])
-SD = np.array([124.11, 0.91, 0.92, 0.34, 0.42])
-B  = 0.3365
+# Features: Elo gap, home rest, away rest, home b2b, away b2b, then the
+# player-rating gaps (Game Score, plus-minus) from players.py. Fit on 2016-17
+# to 2025-26 by research/fit_players.py: 68.7% on held-out 2023-24 to 2026-27
+# vs 67.2% for the same model without players.
+W  = np.array([0.1705, -0.0153, 0.0197, -0.1295, 0.1054, 0.3378, 0.4532])
+MU = np.array([0.0579, 2.1953, 2.1007, 0.2139, 0.2606, 0.1389, -0.0893])
+SD = np.array([121.3698, 1.0517, 1.0351, 0.4101, 0.439, 9.7524, 27.0853])
+B  = 0.2867
+
+# Elo only, for when player ratings aren't available (a backfilled day, where
+# today's ratings would leak results, or a missing state file).
+# Fit on 2014-15 to 2022-23.
+W0  = np.array([0.8038, 0.0318, 0.0122, -0.0479, 0.1212])
+MU0 = np.array([0.0, 2.2, 2.05, 0.13, 0.23])
+SD0 = np.array([124.11, 0.91, 0.92, 0.34, 0.42])
+B0  = 0.3365
 
 # Preseason: last season's ratings say much less (stars rest, rosters changed).
 # Backtested on the 2022-23 to 2025-26 preseasons (263 games), counting the
@@ -82,23 +94,46 @@ B  = 0.3365
 # was ~53% whatever we did. When ESPN posts a betting line, that is used instead.
 PRESEASON_SHRINK = 0.5
 
-def win_prob(elo, rest, home, away, shrink=1.0):
+def win_prob(elo, rest, home, away, shrink=1.0, gap=None):
+    """`gap` is (Game Score gap, plus-minus gap) from players.py, or None."""
     rh, ra = elo.get(home, BASE), elo.get(away, BASE)
     hr = rest.get(home, 3); ar = rest.get(away, 3)
     x = np.array([(rh-ra)*shrink, hr, ar, int(hr<=1), int(ar<=1)])
-    z = np.dot((x-MU)/SD, W) + B
+    if gap is None:
+        z = np.dot((x-MU0)/SD0, W0) + B0
+    else:
+        x = np.append(x, np.array(gap) * shrink)
+        z = np.dot((x-MU)/SD, W) + B
     return rh, ra, float(1/(1+np.exp(-z)))
 
-def game_prob(elo, rest, g, season_type):
+def player_gap(st, home, away, out=None):
+    """(Game Score gap, plus-minus gap), home minus away, without `out` players."""
+    if not st:
+        return None
+    out = out or {}
+    h = players.strength(st, home, [p for p, _ in out.get(home, [])])
+    a = players.strength(st, away, [p for p, _ in out.get(away, [])])
+    return (h["gs"] - a["gs"], h["pm"] - a["pm"])
+
+def game_prob(elo, rest, g, season_type, gap=None):
     """(home elo, away elo, p_home, source) for one scheduled game."""
+    src = "elo" if gap is None else "players"
     if season_type == "preseason":
         market = getattr(g, "p_market", np.nan)
-        rh, ra, p = win_prob(elo, rest, g.home, g.away, PRESEASON_SHRINK)
+        rh, ra, p = win_prob(elo, rest, g.home, g.away, PRESEASON_SHRINK, gap)
         if pd.notna(market):
             return rh, ra, float(market), "market"
-        return rh, ra, p, "elo"
-    rh, ra, p = win_prob(elo, rest, g.home, g.away)
-    return rh, ra, p, "elo"
+        return rh, ra, p, src
+    rh, ra, p = win_prob(elo, rest, g.home, g.away, gap=gap)
+    return rh, ra, p, src
+
+def key_outs(st, team, out):
+    """Names of today's out players who usually play for `team`, biggest loss first."""
+    if not st:
+        return [n for _, n in out.get(team, [])]
+    hurt = [(players.value(st, team, p), n) for p, n in out.get(team, [])
+            if st["usual"].get(f"{p}|{team}", 0) >= 10]
+    return [n for _, n in sorted(hurt, reverse=True)]
 
 def state_before(base_elo, sched, day):
     """Elo and rest days using ONLY regular-season results from before `day`.
@@ -111,9 +146,9 @@ def state_before(base_elo, sched, day):
         played = played[played["date"] < day]
     return update_elo(dict(base_elo), played), rest_days(played, day)
 
-def predict_day(base_elo, sched, pre, day, backfilled=False, inj=None, now=None):
-    """Picks for `day`. `inj` is today's injury_costs; `now` (Eastern) skips
-    games that have already tipped off."""
+def predict_day(base_elo, sched, pre, day, backfilled=False, inj=None, now=None, st=None):
+    """Picks for `day`. `st` is today's player state (None: Elo only), `inj`
+    today's out_today(); `now` (Eastern) skips games that have already tipped off."""
     elo, rest = state_before(base_elo, sched, day)
     out = []
     for slate, season_type in ((games_on(sched, day), "regular"),
@@ -122,19 +157,10 @@ def predict_day(base_elo, sched, pre, day, backfilled=False, inj=None, now=None)
             if now is not None and pd.notna(getattr(g, "tip", pd.NaT)) and g.tip <= now:
                 print(f"  skipped {g.away} @ {g.home}: already started")
                 continue
-            hurt = {}
-            if inj and season_type == "regular":
-                hurt = {t: inj[t] for t in (g.home, g.away) if t in inj}
-            if hurt:
-                adj = dict(elo)
-                for t, h in hurt.items():
-                    adj[t] = adj.get(t, BASE) - h["elo"]
-                _, _, p_plain, _ = game_prob(elo, rest, g, season_type)
-                _, _, p, source = game_prob(adj, rest, g, season_type)
-                rh, ra = elo.get(g.home, BASE), elo.get(g.away, BASE)
-            else:
-                rh, ra, p, source = game_prob(elo, rest, g, season_type)
-                p_plain = p
+            outs = inj if (inj and season_type == "regular") else {}
+            rh, ra, p, source = game_prob(elo, rest, g, season_type,
+                                          player_gap(st, g.home, g.away, outs))
+            _, _, p_plain, _ = game_prob(elo, rest, g, season_type, player_gap(st, g.home, g.away))
             row = {
                 "logged_at_utc": datetime.now(timezone.utc).isoformat(),
                 "game_date": str(day.date()),
@@ -150,9 +176,9 @@ def predict_day(base_elo, sched, pre, day, backfilled=False, inj=None, now=None)
                 # whether they help (score.py compares the two).
                 row["p_home_no_inj"] = round(p_plain, 4)
                 for side, t in (("home", g.home), ("away", g.away)):
-                    if t in hurt:
-                        row[f"inj_{side}"] = hurt[t]["elo"]
-                        row[f"out_{side}"] = hurt[t]["out"]
+                    names = key_outs(st, t, outs)
+                    if names:
+                        row[f"out_{side}"] = names
             if backfilled:
                 # Logged after the game, but computed only from data that
                 # existed before it. Flagged so the site can say so.
@@ -178,7 +204,7 @@ def write_day(rows, day):
         json.dump(rows, f, indent=2)
     return path
 
-def write_upcoming(base_elo, sched, pre, today):
+def write_upcoming(base_elo, sched, pre, today, st=None):
     """Every scheduled game from today on, with a projected pick.
 
     Projections use today's ratings for every future game and are rebuilt each
@@ -193,7 +219,7 @@ def write_upcoming(base_elo, sched, pre, today):
         for g in df[df["date"] >= today].itertuples():
             prior = sched[(sched["date"] < g.date)] if len(sched) else sched
             rest = rest_days(prior, g.date)
-            rh, ra, p, source = game_prob(elo, rest, g, season_type)
+            rh, ra, p, source = game_prob(elo, rest, g, season_type, player_gap(st, g.home, g.away))
             games.append({
                 "game_date": str(g.date.date()),
                 "season_type": season_type,
@@ -258,14 +284,21 @@ def main():
             print(f"backfilled {len(rows)} predictions for {day.date()}")
             write_day(rows, day)
 
-    # Injuries only exist for real mornings, like the odds.
-    inj, now_et = None, None
+    # Player ratings and injuries only exist for real mornings, like the odds:
+    # the saved player state is as of last night, so it would leak results
+    # into a TEST_DATE.
+    inj, now_et, st = None, None, None
     if not TEST_DATE:
         now_et = pd.Timestamp(datetime.now(timezone.utc) - timedelta(hours=5)).tz_localize(None)
-        played = sched.dropna(subset=["home_pts", "away_pts"]) if len(sched) else sched
-        team_games = pd.concat([played["home"], played["away"]]).value_counts().to_dict() if len(played) else {}
-        inj = injury_costs(SEASON, team_games)
-    rows = predict_day(elo, sched, pre, today, inj=inj, now=now_et)
+        st = players.load()
+        if st["last_date"]:
+            st = players.update(st, SEASON, (today - pd.Timedelta(days=1)).date())
+            players.save(st)
+        else:
+            print("  no player state; using Elo only")
+            st = None
+        inj = out_today()
+    rows = predict_day(elo, sched, pre, today, inj=inj, now=now_et, st=st)
     # The job runs several times a day, because GitHub often starts it hours
     # late and a source can briefly miss games. Picks already logged today
     # are never changed; a later run only adds games that are missing.
@@ -283,14 +316,14 @@ def main():
         for r in rows:
             tag = "" if r["season_type"] == "regular" else " [preseason]"
             fav = f" (fav {r['fav']} {r['fav_prob']:.0%})" if "fav" in r else ""
-            hurt = "".join(f" (out {', '.join(r['out_'+s])})" for s in ("away", "home") if "out_"+s in r)
+            hurt = "".join(f" (out {', '.join(r['out_'+s][:3])})" for s in ("away", "home") if "out_"+s in r)
             print(f"  {r['away']} @ {r['home']}: {r['p_home']:.1%} -> {r['pick']}{fav}{tag}{hurt}")
     elif logged:
         print(f"all {len(logged)} games on {today.date()} already logged")
     else:
         print(f"no games on {today.date()}")
 
-    write_upcoming(elo, sched, pre, today)
+    write_upcoming(elo, sched, pre, today, st)
 
 if __name__ == "__main__":
     main()
