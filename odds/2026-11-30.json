@@ -1,0 +1,75 @@
+{
+  "fetched_at_utc": "2026-11-30T23:24:21.706577+00:00",
+  "games": [
+    {
+      "game_date": "2026-11-30",
+      "commence_time": "2026-12-01T00:10:00Z",
+      "away": "Washington Wizards",
+      "home": "Charlotte Hornets",
+      "fav": "Charlotte Hornets",
+      "fav_ml": -160,
+      "fav_prob": 0.5955,
+      "books": 8
+    },
+    {
+      "game_date": "2026-11-30",
+      "commence_time": "2026-12-01T00:10:00Z",
+      "away": "Denver Nuggets",
+      "home": "Detroit Pistons",
+      "fav": "Detroit Pistons",
+      "fav_ml": -184,
+      "fav_prob": 0.6239,
+      "books": 8
+    },
+    {
+      "game_date": "2026-11-30",
+      "commence_time": "2026-12-01T00:40:00Z",
+      "away": "Oklahoma City Thunder",
+      "home": "Brooklyn Nets",
+      "fav": "Oklahoma City Thunder",
+      "fav_ml": -328,
+      "fav_prob": 0.7394,
+      "books": 8
+    },
+    {
+      "game_date": "2026-11-30",
+      "commence_time": "2026-12-01T00:40:00Z",
+      "away": "Los Angeles Lakers",
+      "home": "Houston Rockets",
+      "fav": "Houston Rockets",
+      "fav_ml": -202,
+      "fav_prob": 0.6462,
+      "books": 8
+    },
+    {
+      "game_date": "2026-11-30",
+      "commence_time": "2026-12-01T01:10:00Z",
+      "away": "Boston Celtics",
+      "home": "Dallas Mavericks",
+      "fav": "Boston Celtics",
+      "fav_ml": -141,
+      "fav_prob": 0.5611,
+      "books": 8
+    },
+    {
+      "game_date": "2026-11-30",
+      "commence_time": "2026-12-01T01:10:00Z",
+      "away": "San Antonio Spurs",
+      "home": "Milwaukee Bucks",
+      "fav": "San Antonio Spurs",
+      "fav_ml": -350,
+      "fav_prob": 0.7486,
+      "books": 8
+    },
+    {
+      "game_date": "2026-11-30",
+      "commence_time": "2026-12-01T03:10:00Z",
+      "away": "New Orleans Pelicans",
+      "home": "Sacramento Kings",
+      "fav": "New Orleans Pelicans",
+      "fav_ml": -125,
+      "fav_prob": 0.5361,
+      "books": 8
+    }
+  ]
+}

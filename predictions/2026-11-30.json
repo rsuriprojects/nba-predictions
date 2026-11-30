@@ -1,0 +1,175 @@
+[
+  {
+    "logged_at_utc": "2026-11-30T23:24:21.579344+00:00",
+    "game_date": "2026-11-30",
+    "season_type": "regular",
+    "away": "Washington Wizards",
+    "home": "Charlotte Hornets",
+    "home_elo": 1416.4,
+    "away_elo": 1378.4,
+    "p_home": 0.6141,
+    "pick": "Charlotte Hornets",
+    "source": "players",
+    "p_home_no_inj": 0.6273,
+    "out_home": [
+      "Kon Knueppel",
+      "Dennis Schroder"
+    ],
+    "out_away": [
+      "Justin Champagnie",
+      "Tristan Vukcevic",
+      "Jamir Watkins"
+    ],
+    "fav": "Charlotte Hornets",
+    "fav_ml": -160,
+    "fav_prob": 0.5955
+  },
+  {
+    "logged_at_utc": "2026-11-30T23:24:21.579579+00:00",
+    "game_date": "2026-11-30",
+    "season_type": "regular",
+    "away": "Denver Nuggets",
+    "home": "Detroit Pistons",
+    "home_elo": 1586.4,
+    "away_elo": 1554.2,
+    "p_home": 0.5208,
+    "pick": "Detroit Pistons",
+    "source": "players",
+    "p_home_no_inj": 0.5557,
+    "out_home": [
+      "Cade Cunningham",
+      "Jalen Duren",
+      "Duncan Robinson"
+    ],
+    "out_away": [
+      "Jamal Murray",
+      "Aaron Gordon",
+      "DeMar DeRozan",
+      "Christian Braun",
+      "Spencer Jones"
+    ],
+    "fav": "Detroit Pistons",
+    "fav_ml": -184,
+    "fav_prob": 0.6239
+  },
+  {
+    "logged_at_utc": "2026-11-30T23:24:21.579792+00:00",
+    "game_date": "2026-11-30",
+    "season_type": "regular",
+    "away": "Oklahoma City Thunder",
+    "home": "Brooklyn Nets",
+    "home_elo": 1385.4,
+    "away_elo": 1563.9,
+    "p_home": 0.2454,
+    "pick": "Oklahoma City Thunder",
+    "source": "players",
+    "p_home_no_inj": 0.2653,
+    "out_home": [
+      "Moritz Wagner",
+      "Nolan Traore"
+    ],
+    "out_away": [
+      "Chet Holmgren",
+      "Jalen Williams",
+      "Aday Mara",
+      "Cason Wallace",
+      "Jaylin Williams",
+      "Nikola Topic"
+    ],
+    "fav": "Oklahoma City Thunder",
+    "fav_ml": -328,
+    "fav_prob": 0.7394
+  },
+  {
+    "logged_at_utc": "2026-11-30T23:24:21.579992+00:00",
+    "game_date": "2026-11-30",
+    "season_type": "regular",
+    "away": "Los Angeles Lakers",
+    "home": "Houston Rockets",
+    "home_elo": 1621.6,
+    "away_elo": 1580.4,
+    "p_home": 0.697,
+    "pick": "Houston Rockets",
+    "source": "players",
+    "p_home_no_inj": 0.6926,
+    "fav": "Houston Rockets",
+    "fav_ml": -202,
+    "fav_prob": 0.6462
+  },
+  {
+    "logged_at_utc": "2026-11-30T23:24:21.580156+00:00",
+    "game_date": "2026-11-30",
+    "season_type": "regular",
+    "away": "Boston Celtics",
+    "home": "Dallas Mavericks",
+    "home_elo": 1500.7,
+    "away_elo": 1597.1,
+    "p_home": 0.4819,
+    "pick": "Boston Celtics",
+    "source": "players",
+    "p_home_no_inj": 0.4445,
+    "out_home": [
+      "Dereck Lively II",
+      "Sergio de Larrea",
+      "Caleb Martin"
+    ],
+    "out_away": [
+      "Paul George",
+      "Mitchell Robinson"
+    ],
+    "fav": "Boston Celtics",
+    "fav_ml": -141,
+    "fav_prob": 0.5611
+  },
+  {
+    "logged_at_utc": "2026-11-30T23:24:21.580321+00:00",
+    "game_date": "2026-11-30",
+    "season_type": "regular",
+    "away": "San Antonio Spurs",
+    "home": "Milwaukee Bucks",
+    "home_elo": 1367.9,
+    "away_elo": 1633.5,
+    "p_home": 0.2918,
+    "pick": "San Antonio Spurs",
+    "source": "players",
+    "p_home_no_inj": 0.173,
+    "out_home": [
+      "Myles Turner",
+      "Kasparas Jakucionis"
+    ],
+    "out_away": [
+      "Victor Wembanyama",
+      "Dylan Harper"
+    ],
+    "fav": "San Antonio Spurs",
+    "fav_ml": -350,
+    "fav_prob": 0.7486
+  },
+  {
+    "logged_at_utc": "2026-11-30T23:24:21.580472+00:00",
+    "game_date": "2026-11-30",
+    "season_type": "regular",
+    "away": "New Orleans Pelicans",
+    "home": "Sacramento Kings",
+    "home_elo": 1323.2,
+    "away_elo": 1382.6,
+    "p_home": 0.3718,
+    "pick": "New Orleans Pelicans",
+    "source": "players",
+    "p_home_no_inj": 0.3995,
+    "out_home": [
+      "Zach LaVine",
+      "Maxime Raynaud"
+    ],
+    "out_away": [
+      "Trey Murphy III",
+      "Dejounte Murray",
+      "Yves Missi",
+      "Bennedict Mathurin",
+      "Herbert Jones"
+    ],
+    "fav": "New Orleans Pelicans",
+    "fav_ml": -125,
+    "fav_prob": 0.5361
+  }
+]

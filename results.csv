@@ -351,3 +351,13 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-11-28,regular,Philadelphia 76ers,Houston Rockets,Houston Rockets,0.8011,0.8011,93,131,38,Houston Rockets,True,False,Houston Rockets,0.8158,True,0.6946
 2026-11-28,regular,Oklahoma City Thunder,Milwaukee Bucks,Oklahoma City Thunder,0.2406,0.7594,111,119,8,Milwaukee Bucks,False,False,Oklahoma City Thunder,0.8148,False,0.2154
 2026-11-28,regular,Orlando Magic,Washington Wizards,Orlando Magic,0.4498,0.5502,116,91,-25,Orlando Magic,True,False,Orlando Magic,0.6039,True,0.4468
+2026-11-29,regular,Miami Heat,Cleveland Cavaliers,Cleveland Cavaliers,0.5509,0.5509,124,119,-5,Miami Heat,False,False,Cleveland Cavaliers,0.5017,False,0.5864
+2026-11-29,regular,Orlando Magic,Detroit Pistons,Detroit Pistons,0.7033,0.7033,108,101,-7,Orlando Magic,False,False,Detroit Pistons,0.6275,False,0.7706
+2026-11-29,regular,Los Angeles Clippers,Golden State Warriors,Golden State Warriors,0.6778,0.6778,103,105,2,Golden State Warriors,True,False,Golden State Warriors,0.5759,True,0.7139
+2026-11-29,regular,Los Angeles Lakers,Memphis Grizzlies,Memphis Grizzlies,0.5038,0.5038,103,95,-8,Los Angeles Lakers,False,False,Los Angeles Lakers,0.6374,True,0.5283
+2026-11-29,regular,Atlanta Hawks,New York Knicks,New York Knicks,0.602,0.602,132,108,-24,Atlanta Hawks,False,False,New York Knicks,0.6447,False,0.6405
+2026-11-29,regular,New Orleans Pelicans,Portland Trail Blazers,Portland Trail Blazers,0.8094,0.8094,109,112,3,Portland Trail Blazers,True,False,Portland Trail Blazers,0.7796,True,0.8217
+2026-11-29,regular,Minnesota Timberwolves,Sacramento Kings,Minnesota Timberwolves,0.2802,0.7198,116,98,-18,Minnesota Timberwolves,True,False,Minnesota Timberwolves,0.7531,True,0.2252
+2026-11-29,regular,Boston Celtics,San Antonio Spurs,San Antonio Spurs,0.6211,0.6211,105,126,21,San Antonio Spurs,True,False,San Antonio Spurs,0.6202,True,0.5982
+2026-11-29,regular,Denver Nuggets,Toronto Raptors,Denver Nuggets,0.4448,0.5552,105,118,13,Toronto Raptors,False,False,Denver Nuggets,0.5735,False,0.474
+2026-11-29,regular,Phoenix Suns,Utah Jazz,Phoenix Suns,0.3668,0.6332,105,112,7,Utah Jazz,False,False,Phoenix Suns,0.6259,False,0.3865
