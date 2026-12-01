@@ -1,0 +1,197 @@
+[
+  {
+    "logged_at_utc": "2026-12-01T06:12:04.849307+00:00",
+    "game_date": "2026-12-01",
+    "season_type": "regular",
+    "away": "Los Angeles Clippers",
+    "home": "Phoenix Suns",
+    "home_elo": 1488.0,
+    "away_elo": 1382.5,
+    "p_home": 0.6833,
+    "pick": "Phoenix Suns",
+    "source": "players",
+    "p_home_no_inj": 0.6833,
+    "out_home": [
+      "Mark Williams"
+    ],
+    "out_away": [
+      "Jordan Miller",
+      "Bradley Beal"
+    ],
+    "fav": "Phoenix Suns",
+    "fav_ml": -246,
+    "fav_prob": 0.6833
+  },
+  {
+    "logged_at_utc": "2026-12-01T06:12:04.849523+00:00",
+    "game_date": "2026-12-01",
+    "season_type": "regular",
+    "away": "Minnesota Timberwolves",
+    "home": "Portland Trail Blazers",
+    "home_elo": 1577.7,
+    "away_elo": 1578.6,
+    "p_home": 0.5681,
+    "pick": "Portland Trail Blazers",
+    "source": "players",
+    "p_home_no_inj": 0.5705,
+    "out_home": [
+      "Damian Lillard",
+      "Shaedon Sharpe",
+      "Chris Youngblood",
+      "Vit Krejci"
+    ],
+    "out_away": [
+      "Anthony Edwards",
+      "LaMelo Ball",
+      "Donte DiVincenzo",
+      "Jaylen Clark"
+    ],
+    "fav": "Portland Trail Blazers",
+    "fav_ml": -141,
+    "fav_prob": 0.566
+  },
+  {
+    "logged_at_utc": "2026-12-01T06:12:04.849688+00:00",
+    "game_date": "2026-12-01",
+    "season_type": "regular",
+    "away": "Utah Jazz",
+    "home": "Golden State Warriors",
+    "home_elo": 1484.0,
+    "away_elo": 1388.4,
+    "p_home": 0.6783,
+    "pick": "Golden State Warriors",
+    "source": "players",
+    "p_home_no_inj": 0.7372,
+    "out_home": [
+      "Stephen Curry",
+      "Jimmy Butler III",
+      "Kristaps Porzingis",
+      "Moses Moody"
+    ],
+    "out_away": [
+      "Lauri Markkanen",
+      "Jaren Jackson Jr.",
+      "Svi Mykhailiuk"
+    ],
+    "fav": "Golden State Warriors",
+    "fav_ml": -165,
+    "fav_prob": 0.601
+  },
+  {
+    "logged_at_utc": "2026-12-01T06:12:04.849835+00:00",
+    "game_date": "2026-12-01",
+    "season_type": "regular",
+    "away": "Toronto Raptors",
+    "home": "Houston Rockets",
+    "home_elo": 1621.6,
+    "away_elo": 1512.8,
+    "p_home": 0.729,
+    "pick": "Houston Rockets",
+    "source": "players",
+    "p_home_no_inj": 0.7151,
+    "out_away": [
+      "Kawhi Leonard",
+      "RJ Barrett"
+    ],
+    "fav": "Houston Rockets",
+    "fav_ml": -247,
+    "fav_prob": 0.6867
+  },
+  {
+    "logged_at_utc": "2026-12-01T06:12:04.849987+00:00",
+    "game_date": "2026-12-01",
+    "season_type": "regular",
+    "away": "New York Knicks",
+    "home": "Chicago Bulls",
+    "home_elo": 1452.2,
+    "away_elo": 1567.9,
+    "p_home": 0.36,
+    "pick": "New York Knicks",
+    "source": "players",
+    "p_home_no_inj": 0.3793,
+    "out_home": [
+      "Norman Powell",
+      "Caleb Wilson"
+    ],
+    "out_away": [
+      "Andre Drummond"
+    ],
+    "fav": "New York Knicks",
+    "fav_ml": -305,
+    "fav_prob": 0.7218
+  },
+  {
+    "logged_at_utc": "2026-12-01T06:12:04.850116+00:00",
+    "game_date": "2026-12-01",
+    "season_type": "regular",
+    "away": "Atlanta Hawks",
+    "home": "Miami Heat",
+    "home_elo": 1546.8,
+    "away_elo": 1562.2,
+    "p_home": 0.5967,
+    "pick": "Miami Heat",
+    "source": "players",
+    "p_home_no_inj": 0.5943,
+    "out_away": [
+      "CJ McCollum",
+      "Jock Landale",
+      "Asa Newell",
+      "Mouhamed Gueye"
+    ],
+    "fav": "Miami Heat",
+    "fav_ml": -135,
+    "fav_prob": 0.5517
+  },
+  {
+    "logged_at_utc": "2026-12-01T06:12:04.850252+00:00",
+    "game_date": "2026-12-01",
+    "season_type": "regular",
+    "away": "Memphis Grizzlies",
+    "home": "Philadelphia 76ers",
+    "home_elo": 1560.0,
+    "away_elo": 1538.9,
+    "p_home": 0.6213,
+    "pick": "Philadelphia 76ers",
+    "source": "players",
+    "p_home_no_inj": 0.5955,
+    "out_home": [
+      "Jaylen Brown",
+      "Dean Wade"
+    ],
+    "out_away": [
+      "Cameron Boozer",
+      "Zach Edey",
+      "Scotty Pippen Jr.",
+      "Jerami Grant",
+      "GG Jackson"
+    ],
+    "fav": "Philadelphia 76ers",
+    "fav_ml": -216,
+    "fav_prob": 0.6557
+  },
+  {
+    "logged_at_utc": "2026-12-01T06:12:04.850383+00:00",
+    "game_date": "2026-12-01",
+    "season_type": "regular",
+    "away": "Indiana Pacers",
+    "home": "Cleveland Cavaliers",
+    "home_elo": 1533.4,
+    "away_elo": 1428.3,
+    "p_home": 0.7665,
+    "pick": "Cleveland Cavaliers",
+    "source": "players",
+    "p_home_no_inj": 0.7806,
+    "out_home": [
+      "Evan Mobley",
+      "Nae'Qwan Tomlin"
+    ],
+    "out_away": [
+      "Tyrese Haliburton",
+      "Ben Sheppard",
+      "Johnny Furphy"
+    ],
+    "fav": "Cleveland Cavaliers",
+    "fav_ml": -150,
+    "fav_prob": 0.5793
+  }
+]
