@@ -185,6 +185,7 @@
   .tag.pre { color: var(--accent-2); border-color: rgba(255,179,71,.35); background: rgba(255,179,71,.08); }
   .tag.bf { color: var(--ink-3); border-color: var(--line); }
   .tag.inj { color: var(--bad); border-color: rgba(255,84,112,.35); background: rgba(255,84,112,.08); }
+  .tag.vegas { color: var(--accent-2); border-color: rgba(255,179,71,.35); background: transparent; }
   .out-line { margin-top: 10px; font-size: 12px; color: var(--ink-3); line-height: 1.5; }
   .out-line b { color: var(--ink-2); font-weight: 600; }
   .teams { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; margin: 16px 0 14px; }
@@ -514,6 +515,17 @@ function probBar(g) {
 }
 const injuryFlip = g => g.p_home_no_inj != null && !isNaN(g.p_home_no_inj) &&
   (g.p_home > .5) !== (g.p_home_no_inj > .5);
+// Vegas's chance for the home team, or null when there's no line.
+const vegasHome = g => {
+  const fp = parseFloat(g.fav_prob);
+  if (!g.fav || isNaN(fp)) return null;
+  return g.fav === g.home ? fp : 1 - fp;
+};
+// The model and Vegas are 10+ points apart. This season, on games like that,
+// the favorite has been right more often than the model. A warning only:
+// the pick itself never uses the line.
+const VEGAS_GAP = 0.10;
+const vegasGap = g => { const v = vegasHome(g); return v == null ? 0 : Math.abs(g.p_home - v); };
 function card(g, { result = null } = {}) {
   const conf = Math.max(g.p_home, 1 - g.p_home);
   const done = result != null;
@@ -528,6 +540,7 @@ function card(g, { result = null } = {}) {
     typeOf(g) === "preseason" ? `<span class="tag pre">Preseason</span>` : "",
     g.backfilled ? `<span class="tag bf" title="Logged after the game, computed only from data available before it">Backfilled</span>` : "",
     injuryFlip(g) ? `<span class="tag inj" title="Without injuries the model would have picked the other team">Injury flip</span>` : "",
+    vegasGap(g) >= VEGAS_GAP ? `<span class="tag vegas" title="The model and Vegas are ${Math.round(vegasGap(g) * 100)} points apart on this game. On games like this, Vegas has been right more often.">Vegas disagrees</span>` : "",
   ].join(" ");
   // Main players ruled out, biggest loss first (today's games only).
   const out = ["away", "home"].filter(s => (g["out_" + s] || []).length).map(s => {
