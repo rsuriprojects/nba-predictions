@@ -1,0 +1,75 @@
+[
+  {
+    "logged_at_utc": "2026-12-03T12:36:18.627456+00:00",
+    "game_date": "2026-12-03",
+    "season_type": "regular",
+    "away": "Washington Wizards",
+    "home": "Miami Heat",
+    "home_elo": 1550.8,
+    "away_elo": 1373.9,
+    "p_home": 0.8199,
+    "pick": "Miami Heat",
+    "source": "players",
+    "p_home_no_inj": 0.8199,
+    "out_away": [
+      "Justin Champagnie",
+      "Tristan Vukcevic",
+      "Jamir Watkins"
+    ],
+    "fav": "Miami Heat",
+    "fav_ml": -460,
+    "fav_prob": 0.7894
+  },
+  {
+    "logged_at_utc": "2026-12-03T12:36:18.627670+00:00",
+    "game_date": "2026-12-03",
+    "season_type": "regular",
+    "away": "Cleveland Cavaliers",
+    "home": "Chicago Bulls",
+    "home_elo": 1459.1,
+    "away_elo": 1514.4,
+    "p_home": 0.3638,
+    "pick": "Cleveland Cavaliers",
+    "source": "players",
+    "p_home_no_inj": 0.3643,
+    "out_home": [
+      "Norman Powell",
+      "Caleb Wilson"
+    ],
+    "out_away": [
+      "Evan Mobley",
+      "Nae'Qwan Tomlin"
+    ],
+    "fav": "Cleveland Cavaliers",
+    "fav_ml": -161,
+    "fav_prob": 0.5953
+  },
+  {
+    "logged_at_utc": "2026-12-03T12:36:18.627848+00:00",
+    "game_date": "2026-12-03",
+    "season_type": "regular",
+    "away": "Utah Jazz",
+    "home": "Portland Trail Blazers",
+    "home_elo": 1568.3,
+    "away_elo": 1394.3,
+    "p_home": 0.7907,
+    "pick": "Portland Trail Blazers",
+    "source": "players",
+    "p_home_no_inj": 0.8207,
+    "out_home": [
+      "Damian Lillard",
+      "Shaedon Sharpe",
+      "Chris Youngblood",
+      "Vit Krejci"
+    ],
+    "out_away": [
+      "Lauri Markkanen",
+      "Jaren Jackson Jr.",
+      "Svi Mykhailiuk",
+      "Josh Green"
+    ],
+    "fav": "Portland Trail Blazers",
+    "fav_ml": -405,
+    "fav_prob": 0.7712
+  }
+]
