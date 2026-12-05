@@ -1,0 +1,50 @@
+[
+  {
+    "logged_at_utc": "2026-12-05T18:47:03.228559+00:00",
+    "game_date": "2026-12-05",
+    "season_type": "regular",
+    "away": "Boston Celtics",
+    "home": "Detroit Pistons",
+    "home_elo": 1596.6,
+    "away_elo": 1611.2,
+    "p_home": 0.5165,
+    "pick": "Detroit Pistons",
+    "source": "players",
+    "p_home_no_inj": 0.556,
+    "out_home": [
+      "Cade Cunningham",
+      "Jalen Duren"
+    ],
+    "fav": "Boston Celtics",
+    "fav_ml": -210,
+    "fav_prob": 0.653
+  },
+  {
+    "logged_at_utc": "2026-12-05T18:47:03.228798+00:00",
+    "game_date": "2026-12-05",
+    "season_type": "regular",
+    "away": "Memphis Grizzlies",
+    "home": "Portland Trail Blazers",
+    "home_elo": 1570.7,
+    "away_elo": 1530.6,
+    "p_home": 0.6211,
+    "pick": "Portland Trail Blazers",
+    "source": "players",
+    "p_home_no_inj": 0.6388,
+    "out_home": [
+      "Damian Lillard",
+      "Robert Williams III",
+      "Shaedon Sharpe",
+      "Vit Krejci"
+    ],
+    "out_away": [
+      "Cameron Boozer",
+      "Scotty Pippen Jr.",
+      "Jerami Grant",
+      "GG Jackson"
+    ],
+    "fav": "Portland Trail Blazers",
+    "fav_ml": -190,
+    "fav_prob": 0.6313
+  }
+]

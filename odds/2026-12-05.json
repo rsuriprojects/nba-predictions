@@ -1,0 +1,25 @@
+{
+  "fetched_at_utc": "2026-12-05T18:47:03.359926+00:00",
+  "games": [
+    {
+      "game_date": "2026-12-05",
+      "commence_time": "2026-12-06T00:40:00Z",
+      "away": "Boston Celtics",
+      "home": "Detroit Pistons",
+      "fav": "Boston Celtics",
+      "fav_ml": -210,
+      "fav_prob": 0.653,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-05",
+      "commence_time": "2026-12-06T03:10:00Z",
+      "away": "Memphis Grizzlies",
+      "home": "Portland Trail Blazers",
+      "fav": "Portland Trail Blazers",
+      "fav_ml": -190,
+      "fav_prob": 0.6313,
+      "books": 9
+    }
+  ]
+}
