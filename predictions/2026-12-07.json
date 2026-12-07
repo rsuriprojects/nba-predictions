@@ -1,0 +1,100 @@
+[
+  {
+    "logged_at_utc": "2026-12-07T23:50:08.133470+00:00",
+    "game_date": "2026-12-07",
+    "season_type": "regular",
+    "away": "Charlotte Hornets",
+    "home": "Toronto Raptors",
+    "home_elo": 1506.6,
+    "away_elo": 1420.2,
+    "p_home": 0.7019,
+    "pick": "Toronto Raptors",
+    "source": "players",
+    "p_home_no_inj": 0.7132,
+    "out_home": [
+      "Kawhi Leonard",
+      "RJ Barrett"
+    ],
+    "out_away": [
+      "Kon Knueppel"
+    ],
+    "fav": "Toronto Raptors",
+    "fav_ml": -220,
+    "fav_prob": 0.6635
+  },
+  {
+    "logged_at_utc": "2026-12-07T23:50:08.133672+00:00",
+    "game_date": "2026-12-07",
+    "season_type": "regular",
+    "away": "Miami Heat",
+    "home": "Indiana Pacers",
+    "home_elo": 1458.4,
+    "away_elo": 1552.4,
+    "p_home": 0.5264,
+    "pick": "Indiana Pacers",
+    "source": "players",
+    "p_home_no_inj": 0.4291,
+    "out_home": [
+      "Quenton Jackson",
+      "Ben Sheppard",
+      "Johnny Furphy"
+    ],
+    "out_away": [
+      "Giannis Antetokounmpo"
+    ],
+    "fav": "Indiana Pacers",
+    "fav_ml": -160,
+    "fav_prob": 0.5926
+  },
+  {
+    "logged_at_utc": "2026-12-07T23:50:08.133827+00:00",
+    "game_date": "2026-12-07",
+    "season_type": "regular",
+    "away": "Brooklyn Nets",
+    "home": "Chicago Bulls",
+    "home_elo": 1450.1,
+    "away_elo": 1395.2,
+    "p_home": 0.6677,
+    "pick": "Chicago Bulls",
+    "source": "players",
+    "p_home_no_inj": 0.7037,
+    "out_home": [
+      "Norman Powell",
+      "Josh Giddey",
+      "Caleb Wilson"
+    ],
+    "out_away": [
+      "Moritz Wagner",
+      "Nolan Traore"
+    ],
+    "fav": "Chicago Bulls",
+    "fav_ml": -125,
+    "fav_prob": 0.5373
+  },
+  {
+    "logged_at_utc": "2026-12-07T23:50:08.133979+00:00",
+    "game_date": "2026-12-07",
+    "season_type": "regular",
+    "away": "Golden State Warriors",
+    "home": "New Orleans Pelicans",
+    "home_elo": 1386.1,
+    "away_elo": 1476.2,
+    "p_home": 0.4624,
+    "pick": "Golden State Warriors",
+    "source": "players",
+    "p_home_no_inj": 0.4583,
+    "out_home": [
+      "Bennedict Mathurin",
+      "Karlo Matkovic"
+    ],
+    "out_away": [
+      "Jimmy Butler III",
+      "Kristaps Porzingis",
+      "Moses Moody",
+      "Gary Payton II"
+    ],
+    "fav": "Golden State Warriors",
+    "fav_ml": -140,
+    "fav_prob": 0.5592
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "fetched_at_utc": "2026-12-07T23:50:08.252440+00:00",
+  "games": [
+    {
+      "game_date": "2026-12-07",
+      "commence_time": "2026-12-08T00:10:00Z",
+      "away": "Miami Heat",
+      "home": "Indiana Pacers",
+      "fav": "Indiana Pacers",
+      "fav_ml": -160,
+      "fav_prob": 0.5926,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-07",
+      "commence_time": "2026-12-08T00:40:00Z",
+      "away": "Charlotte Hornets",
+      "home": "Toronto Raptors",
+      "fav": "Toronto Raptors",
+      "fav_ml": -220,
+      "fav_prob": 0.6635,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-07",
+      "commence_time": "2026-12-08T01:10:00Z",
+      "away": "Brooklyn Nets",
+      "home": "Chicago Bulls",
+      "fav": "Chicago Bulls",
+      "fav_ml": -125,
+      "fav_prob": 0.5373,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-07",
+      "commence_time": "2026-12-08T01:10:00Z",
+      "away": "Golden State Warriors",
+      "home": "New Orleans Pelicans",
+      "fav": "Golden State Warriors",
+      "fav_ml": -140,
+      "fav_prob": 0.5592,
+      "books": 9
+    }
+  ]
+}
