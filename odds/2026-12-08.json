@@ -1,0 +1,25 @@
+{
+  "fetched_at_utc": "2026-12-08T06:07:00.643926+00:00",
+  "games": [
+    {
+      "game_date": "2026-12-08",
+      "commence_time": "2026-12-09T00:10:00Z",
+      "away": "Boston Celtics",
+      "home": "Atlanta Hawks",
+      "fav": "Boston Celtics",
+      "fav_ml": -197,
+      "fav_prob": 0.6426,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-08",
+      "commence_time": "2026-12-09T02:40:00Z",
+      "away": "San Antonio Spurs",
+      "home": "Memphis Grizzlies",
+      "fav": "San Antonio Spurs",
+      "fav_ml": -350,
+      "fav_prob": 0.7449,
+      "books": 9
+    }
+  ]
+}

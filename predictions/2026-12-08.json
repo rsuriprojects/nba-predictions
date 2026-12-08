@@ -1,0 +1,46 @@
+[
+  {
+    "logged_at_utc": "2026-12-08T06:07:00.469982+00:00",
+    "game_date": "2026-12-08",
+    "season_type": "regular",
+    "away": "Boston Celtics",
+    "home": "Atlanta Hawks",
+    "home_elo": 1552.4,
+    "away_elo": 1622.7,
+    "p_home": 0.4882,
+    "pick": "Boston Celtics",
+    "source": "players",
+    "p_home_no_inj": 0.4755,
+    "out_home": [
+      "CJ McCollum",
+      "Asa Newell",
+      "Mouhamed Gueye",
+      "Luguentz Dort"
+    ],
+    "fav": "Boston Celtics",
+    "fav_ml": -197,
+    "fav_prob": 0.6426
+  },
+  {
+    "logged_at_utc": "2026-12-08T06:07:00.470124+00:00",
+    "game_date": "2026-12-08",
+    "season_type": "regular",
+    "away": "San Antonio Spurs",
+    "home": "Memphis Grizzlies",
+    "home_elo": 1544.3,
+    "away_elo": 1629.8,
+    "p_home": 0.3212,
+    "pick": "San Antonio Spurs",
+    "source": "players",
+    "p_home_no_inj": 0.3379,
+    "out_home": [
+      "Cameron Boozer",
+      "Scotty Pippen Jr.",
+      "Jerami Grant",
+      "GG Jackson"
+    ],
+    "fav": "San Antonio Spurs",
+    "fav_ml": -350,
+    "fav_prob": 0.7449
+  }
+]
