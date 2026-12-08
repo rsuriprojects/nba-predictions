@@ -401,3 +401,7 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-06,regular,Washington Wizards,New York Knicks,New York Knicks,0.7851,0.7851,115,112,-3,Washington Wizards,False,False,New York Knicks,0.789,False,0.7815
 2026-12-06,regular,Los Angeles Lakers,Oklahoma City Thunder,Oklahoma City Thunder,0.5337,0.5337,117,113,-4,Los Angeles Lakers,False,False,Oklahoma City Thunder,0.519,False,0.529
 2026-12-06,regular,Milwaukee Bucks,Utah Jazz,Utah Jazz,0.5935,0.5935,109,136,27,Utah Jazz,True,False,Utah Jazz,0.5762,True,0.5771
+2026-12-07,regular,Brooklyn Nets,Chicago Bulls,Chicago Bulls,0.6677,0.6677,118,91,-27,Brooklyn Nets,False,False,Chicago Bulls,0.5373,False,0.7037
+2026-12-07,regular,Miami Heat,Indiana Pacers,Indiana Pacers,0.5264,0.5264,110,138,28,Indiana Pacers,True,False,Indiana Pacers,0.5926,True,0.4291
+2026-12-07,regular,Golden State Warriors,New Orleans Pelicans,Golden State Warriors,0.4624,0.5376,120,119,-1,Golden State Warriors,True,False,Golden State Warriors,0.5592,True,0.4583
+2026-12-07,regular,Charlotte Hornets,Toronto Raptors,Toronto Raptors,0.7019,0.7019,111,117,6,Toronto Raptors,True,False,Toronto Raptors,0.6635,True,0.7132
