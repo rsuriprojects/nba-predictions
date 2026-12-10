@@ -405,3 +405,5 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-07,regular,Miami Heat,Indiana Pacers,Indiana Pacers,0.5264,0.5264,110,138,28,Indiana Pacers,True,False,Indiana Pacers,0.5926,True,0.4291
 2026-12-07,regular,Golden State Warriors,New Orleans Pelicans,Golden State Warriors,0.4624,0.5376,120,119,-1,Golden State Warriors,True,False,Golden State Warriors,0.5592,True,0.4583
 2026-12-07,regular,Charlotte Hornets,Toronto Raptors,Toronto Raptors,0.7019,0.7019,111,117,6,Toronto Raptors,True,False,Toronto Raptors,0.6635,True,0.7132
+2026-12-08,regular,Boston Celtics,Atlanta Hawks,Boston Celtics,0.4882,0.5118,111,97,-14,Boston Celtics,True,False,Boston Celtics,0.6426,True,0.4755
+2026-12-08,regular,San Antonio Spurs,Memphis Grizzlies,San Antonio Spurs,0.3212,0.6788,109,91,-18,San Antonio Spurs,True,False,San Antonio Spurs,0.7449,True,0.3379
