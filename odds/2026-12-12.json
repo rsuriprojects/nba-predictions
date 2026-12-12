@@ -1,0 +1,85 @@
+{
+  "fetched_at_utc": "2026-12-12T06:32:42.914516+00:00",
+  "games": [
+    {
+      "game_date": "2026-12-12",
+      "commence_time": "2026-12-12T22:10:00Z",
+      "away": "Milwaukee Bucks",
+      "home": "Memphis Grizzlies",
+      "fav": "Memphis Grizzlies",
+      "fav_ml": -388,
+      "fav_prob": 0.7629,
+      "books": 8
+    },
+    {
+      "game_date": "2026-12-12",
+      "commence_time": "2026-12-13T00:10:00Z",
+      "away": "Charlotte Hornets",
+      "home": "Washington Wizards",
+      "fav": "Washington Wizards",
+      "fav_ml": -111,
+      "fav_prob": 0.5032,
+      "books": 6
+    },
+    {
+      "game_date": "2026-12-12",
+      "commence_time": "2026-12-13T00:40:00Z",
+      "away": "Orlando Magic",
+      "home": "Philadelphia 76ers",
+      "fav": "Philadelphia 76ers",
+      "fav_ml": -152,
+      "fav_prob": 0.5801,
+      "books": 8
+    },
+    {
+      "game_date": "2026-12-12",
+      "commence_time": "2026-12-13T01:10:00Z",
+      "away": "Golden State Warriors",
+      "home": "Cleveland Cavaliers",
+      "fav": "Cleveland Cavaliers",
+      "fav_ml": -145,
+      "fav_prob": 0.5707,
+      "books": 8
+    },
+    {
+      "game_date": "2026-12-12",
+      "commence_time": "2026-12-13T01:40:00Z",
+      "away": "New York Knicks",
+      "home": "Miami Heat",
+      "fav": "Miami Heat",
+      "fav_ml": -136,
+      "fav_prob": 0.5557,
+      "books": 8
+    },
+    {
+      "game_date": "2026-12-12",
+      "commence_time": "2026-12-13T02:10:00Z",
+      "away": "Minnesota Timberwolves",
+      "home": "Phoenix Suns",
+      "fav": "Minnesota Timberwolves",
+      "fav_ml": -131,
+      "fav_prob": 0.5434,
+      "books": 8
+    },
+    {
+      "game_date": "2026-12-12",
+      "commence_time": "2026-12-13T02:40:00Z",
+      "away": "Denver Nuggets",
+      "home": "Utah Jazz",
+      "fav": "Denver Nuggets",
+      "fav_ml": -220,
+      "fav_prob": 0.6577,
+      "books": 8
+    },
+    {
+      "game_date": "2026-12-12",
+      "commence_time": "2026-12-13T03:10:00Z",
+      "away": "Atlanta Hawks",
+      "home": "Portland Trail Blazers",
+      "fav": "Portland Trail Blazers",
+      "fav_ml": -117,
+      "fav_prob": 0.5179,
+      "books": 7
+    }
+  ]
+}

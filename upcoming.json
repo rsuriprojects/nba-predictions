@@ -1,6 +1,6 @@
 {
- "generated_at_utc": "2026-12-12T04:33:57.134959+00:00",
- "today": "2026-12-11",
+ "generated_at_utc": "2026-12-12T06:32:46.258424+00:00",
+ "today": "2026-12-12",
  "elo": {
   "San Antonio Spurs": 1640.4,
   "Houston Rockets": 1634.7,
@@ -129,7 +129,7 @@
    "home": "Brooklyn Nets",
    "home_elo": 1421.1,
    "away_elo": 1632.2,
-   "p_home": 0.2529,
+   "p_home": 0.2544,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -184,7 +184,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1388.0,
-   "p_home": 0.8783,
+   "p_home": 0.8723,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -195,7 +195,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1384.0,
-   "p_home": 0.8007,
+   "p_home": 0.7995,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -316,7 +316,7 @@
    "home": "Cleveland Cavaliers",
    "home_elo": 1495.0,
    "away_elo": 1640.4,
-   "p_home": 0.346,
+   "p_home": 0.3586,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -338,7 +338,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1384.0,
-   "p_home": 0.8445,
+   "p_home": 0.8435,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -470,7 +470,7 @@
    "home": "Toronto Raptors",
    "home_elo": 1516.1,
    "away_elo": 1640.4,
-   "p_home": 0.3614,
+   "p_home": 0.3743,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -514,7 +514,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1409.7,
-   "p_home": 0.8276,
+   "p_home": 0.8265,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -613,7 +613,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1436.6,
-   "p_home": 0.8768,
+   "p_home": 0.8707,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -701,7 +701,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1598.0,
-   "p_home": 0.5993,
+   "p_home": 0.5974,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -778,7 +778,7 @@
    "home": "New Orleans Pelicans",
    "home_elo": 1379.8,
    "away_elo": 1640.4,
-   "p_home": 0.1854,
+   "p_home": 0.1939,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -899,7 +899,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1373.4,
-   "p_home": 0.9059,
+   "p_home": 0.9011,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -954,7 +954,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1538.0,
-   "p_home": 0.6737,
+   "p_home": 0.672,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -965,7 +965,7 @@
    "home": "Brooklyn Nets",
    "home_elo": 1421.1,
    "away_elo": 1640.4,
-   "p_home": 0.1645,
+   "p_home": 0.1722,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -1108,7 +1108,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1551.9,
-   "p_home": 0.628,
+   "p_home": 0.6262,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -1152,7 +1152,7 @@
    "home": "New York Knicks",
    "home_elo": 1546.9,
    "away_elo": 1640.4,
-   "p_home": 0.343,
+   "p_home": 0.3556,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -1372,7 +1372,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1543.0,
-   "p_home": 0.8157,
+   "p_home": 0.8072,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -1383,7 +1383,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1495.0,
-   "p_home": 0.7124,
+   "p_home": 0.7109,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -1482,7 +1482,7 @@
    "home": "Memphis Grizzlies",
    "home_elo": 1533.7,
    "away_elo": 1640.4,
-   "p_home": 0.3174,
+   "p_home": 0.3295,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -1526,7 +1526,7 @@
    "home": "Chicago Bulls",
    "home_elo": 1436.6,
    "away_elo": 1632.2,
-   "p_home": 0.234,
+   "p_home": 0.2354,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -1603,7 +1603,7 @@
    "home": "Charlotte Hornets",
    "home_elo": 1410.5,
    "away_elo": 1640.4,
-   "p_home": 0.1796,
+   "p_home": 0.1879,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -1735,7 +1735,7 @@
    "home": "Utah Jazz",
    "home_elo": 1409.7,
    "away_elo": 1632.2,
-   "p_home": 0.2708,
+   "p_home": 0.2723,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -1746,7 +1746,7 @@
    "home": "Washington Wizards",
    "home_elo": 1384.0,
    "away_elo": 1640.4,
-   "p_home": 0.199,
+   "p_home": 0.208,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -1856,7 +1856,7 @@
    "home": "Portland Trail Blazers",
    "home_elo": 1538.0,
    "away_elo": 1632.2,
-   "p_home": 0.5077,
+   "p_home": 0.5096,
    "pick": "Portland Trail Blazers",
    "source": "players"
   },
@@ -1900,7 +1900,7 @@
    "home": "Minnesota Timberwolves",
    "home_elo": 1583.0,
    "away_elo": 1640.4,
-   "p_home": 0.3313,
+   "p_home": 0.3436,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -1988,7 +1988,7 @@
    "home": "Phoenix Suns",
    "home_elo": 1463.8,
    "away_elo": 1632.2,
-   "p_home": 0.3568,
+   "p_home": 0.3586,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -2164,7 +2164,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1472.3,
-   "p_home": 0.8211,
+   "p_home": 0.8128,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -2241,7 +2241,7 @@
    "home": "Los Angeles Lakers",
    "home_elo": 1579.3,
    "away_elo": 1632.2,
-   "p_home": 0.5285,
+   "p_home": 0.5304,
    "pick": "Los Angeles Lakers",
    "source": "players"
   },
@@ -2362,7 +2362,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1533.7,
-   "p_home": 0.8271,
+   "p_home": 0.819,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -2439,7 +2439,7 @@
    "home": "Los Angeles Clippers",
    "home_elo": 1388.0,
    "away_elo": 1632.2,
-   "p_home": 0.2843,
+   "p_home": 0.2859,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -2461,7 +2461,7 @@
    "home": "Atlanta Hawks",
    "home_elo": 1543.0,
    "away_elo": 1640.4,
-   "p_home": 0.3313,
+   "p_home": 0.3436,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -2549,7 +2549,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1634.7,
-   "p_home": 0.5283,
+   "p_home": 0.5264,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -2714,7 +2714,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1546.9,
-   "p_home": 0.6745,
+   "p_home": 0.6728,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -2857,7 +2857,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1379.8,
-   "p_home": 0.8877,
+   "p_home": 0.8821,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -2967,7 +2967,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1421.1,
-   "p_home": 0.8442,
+   "p_home": 0.8431,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -3077,7 +3077,7 @@
    "home": "New Orleans Pelicans",
    "home_elo": 1379.8,
    "away_elo": 1640.4,
-   "p_home": 0.1861,
+   "p_home": 0.1946,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -3187,7 +3187,7 @@
    "home": "Washington Wizards",
    "home_elo": 1384.0,
    "away_elo": 1632.2,
-   "p_home": 0.1954,
+   "p_home": 0.1967,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -3286,7 +3286,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1472.3,
-   "p_home": 0.7789,
+   "p_home": 0.7776,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -3363,7 +3363,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1551.9,
-   "p_home": 0.7738,
+   "p_home": 0.764,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -3385,7 +3385,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1552.3,
-   "p_home": 0.5994,
+   "p_home": 0.5976,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -3539,7 +3539,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1583.0,
-   "p_home": 0.727,
+   "p_home": 0.7159,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -3550,7 +3550,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1410.5,
-   "p_home": 0.8604,
+   "p_home": 0.8595,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -3682,7 +3682,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1538.0,
-   "p_home": 0.7754,
+   "p_home": 0.7657,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -3693,7 +3693,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1516.1,
-   "p_home": 0.7045,
+   "p_home": 0.7029,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -3836,7 +3836,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1634.7,
-   "p_home": 0.6486,
+   "p_home": 0.6359,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -3858,7 +3858,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1388.0,
-   "p_home": 0.8178,
+   "p_home": 0.8166,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -3935,7 +3935,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1410.5,
-   "p_home": 0.8577,
+   "p_home": 0.8508,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -4045,7 +4045,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1463.8,
-   "p_home": 0.7627,
+   "p_home": 0.7613,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -4122,7 +4122,7 @@
    "home": "Golden State Warriors",
    "home_elo": 1493.2,
    "away_elo": 1640.4,
-   "p_home": 0.2948,
+   "p_home": 0.3064,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -4276,7 +4276,7 @@
    "home": "Toronto Raptors",
    "home_elo": 1516.1,
    "away_elo": 1632.2,
-   "p_home": 0.4279,
+   "p_home": 0.4298,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -4309,7 +4309,7 @@
    "home": "Golden State Warriors",
    "home_elo": 1493.2,
    "away_elo": 1640.4,
-   "p_home": 0.2909,
+   "p_home": 0.3024,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -4364,7 +4364,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1579.3,
-   "p_home": 0.6185,
+   "p_home": 0.6167,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -4408,7 +4408,7 @@
    "home": "Los Angeles Clippers",
    "home_elo": 1388.0,
    "away_elo": 1640.4,
-   "p_home": 0.2261,
+   "p_home": 0.2359,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -4529,7 +4529,7 @@
    "home": "Charlotte Hornets",
    "home_elo": 1410.5,
    "away_elo": 1632.2,
-   "p_home": 0.2651,
+   "p_home": 0.2666,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -4606,7 +4606,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1523.0,
-   "p_home": 0.8165,
+   "p_home": 0.8081,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -4628,7 +4628,7 @@
    "home": "Atlanta Hawks",
    "home_elo": 1543.0,
    "away_elo": 1632.2,
-   "p_home": 0.5082,
+   "p_home": 0.5101,
    "pick": "Atlanta Hawks",
    "source": "players"
   },
@@ -4771,7 +4771,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1579.3,
-   "p_home": 0.7277,
+   "p_home": 0.7166,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -4848,7 +4848,7 @@
    "home": "Philadelphia 76ers",
    "home_elo": 1552.3,
    "away_elo": 1632.2,
-   "p_home": 0.4686,
+   "p_home": 0.4705,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -4958,7 +4958,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1527.9,
-   "p_home": 0.6676,
+   "p_home": 0.6659,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -5002,7 +5002,7 @@
    "home": "Dallas Mavericks",
    "home_elo": 1494.8,
    "away_elo": 1640.4,
-   "p_home": 0.2766,
+   "p_home": 0.2877,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -5079,7 +5079,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1493.2,
-   "p_home": 0.7088,
+   "p_home": 0.7073,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -5200,7 +5200,7 @@
    "home": "Oklahoma City Thunder",
    "home_elo": 1559.8,
    "away_elo": 1640.4,
-   "p_home": 0.3813,
+   "p_home": 0.3944,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -5233,7 +5233,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1583.0,
-   "p_home": 0.6222,
+   "p_home": 0.6204,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -5354,7 +5354,7 @@
    "home": "Orlando Magic",
    "home_elo": 1523.0,
    "away_elo": 1640.4,
-   "p_home": 0.2287,
+   "p_home": 0.2386,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -5398,7 +5398,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1516.1,
-   "p_home": 0.7045,
+   "p_home": 0.7029,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -5508,7 +5508,7 @@
    "home": "Miami Heat",
    "home_elo": 1551.9,
    "away_elo": 1640.4,
-   "p_home": 0.3217,
+   "p_home": 0.3338,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -5684,7 +5684,7 @@
    "home": "Memphis Grizzlies",
    "home_elo": 1533.7,
    "away_elo": 1640.4,
-   "p_home": 0.3174,
+   "p_home": 0.3295,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -5695,7 +5695,7 @@
    "home": "Oklahoma City Thunder",
    "home_elo": 1559.8,
    "away_elo": 1632.2,
-   "p_home": 0.5086,
+   "p_home": 0.5105,
    "pick": "Oklahoma City Thunder",
    "source": "players"
   },
@@ -5761,7 +5761,7 @@
    "home": "Memphis Grizzlies",
    "home_elo": 1533.7,
    "away_elo": 1632.2,
-   "p_home": 0.4143,
+   "p_home": 0.4162,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -5772,7 +5772,7 @@
    "home": "Minnesota Timberwolves",
    "home_elo": 1583.0,
    "away_elo": 1640.4,
-   "p_home": 0.4515,
+   "p_home": 0.4652,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -5904,7 +5904,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1495.0,
-   "p_home": 0.7004,
+   "p_home": 0.6987,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -5959,7 +5959,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1533.7,
-   "p_home": 0.7968,
+   "p_home": 0.7877,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -6102,7 +6102,7 @@
    "home": "Minnesota Timberwolves",
    "home_elo": 1583.0,
    "away_elo": 1632.2,
-   "p_home": 0.5246,
+   "p_home": 0.5265,
    "pick": "Minnesota Timberwolves",
    "source": "players"
   },
@@ -6135,7 +6135,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1527.9,
-   "p_home": 0.768,
+   "p_home": 0.758,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -6223,7 +6223,7 @@
    "home": "Indiana Pacers",
    "home_elo": 1472.3,
    "away_elo": 1632.2,
-   "p_home": 0.387,
+   "p_home": 0.3888,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -6322,7 +6322,7 @@
    "home": "Denver Nuggets",
    "home_elo": 1527.9,
    "away_elo": 1640.4,
-   "p_home": 0.3544,
+   "p_home": 0.3671,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -6476,7 +6476,7 @@
    "home": "Detroit Pistons",
    "home_elo": 1598.0,
    "away_elo": 1632.2,
-   "p_home": 0.545,
+   "p_home": 0.5469,
    "pick": "Detroit Pistons",
    "source": "players"
   },
@@ -6487,8 +6487,8 @@
    "home": "Houston Rockets",
    "home_elo": 1634.7,
    "away_elo": 1640.4,
-   "p_home": 0.4914,
-   "pick": "San Antonio Spurs",
+   "p_home": 0.5052,
+   "pick": "Houston Rockets",
    "source": "players"
   },
   {
@@ -6619,7 +6619,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1552.3,
-   "p_home": 0.6733,
+   "p_home": 0.6716,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -6674,7 +6674,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1546.9,
-   "p_home": 0.7768,
+   "p_home": 0.7671,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -6784,7 +6784,7 @@
    "home": "Chicago Bulls",
    "home_elo": 1436.6,
    "away_elo": 1632.2,
-   "p_home": 0.2922,
+   "p_home": 0.2938,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -6839,7 +6839,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1384.0,
-   "p_home": 0.9012,
+   "p_home": 0.8962,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -6949,7 +6949,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1533.7,
-   "p_home": 0.6994,
+   "p_home": 0.6978,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -7026,7 +7026,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1552.3,
-   "p_home": 0.7726,
+   "p_home": 0.7627,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -7037,7 +7037,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1559.8,
-   "p_home": 0.5651,
+   "p_home": 0.5632,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -7224,7 +7224,7 @@
    "home": "New York Knicks",
    "home_elo": 1546.9,
    "away_elo": 1632.2,
-   "p_home": 0.4589,
+   "p_home": 0.4608,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -7235,7 +7235,7 @@
    "home": "Oklahoma City Thunder",
    "home_elo": 1559.8,
    "away_elo": 1640.4,
-   "p_home": 0.3858,
+   "p_home": 0.3989,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -7323,7 +7323,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1317.6,
-   "p_home": 0.8981,
+   "p_home": 0.8974,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -7345,8 +7345,8 @@
    "home": "Houston Rockets",
    "home_elo": 1634.7,
    "away_elo": 1640.4,
-   "p_home": 0.4878,
-   "pick": "San Antonio Spurs",
+   "p_home": 0.5016,
+   "pick": "Houston Rockets",
    "source": "players"
   },
   {
@@ -7521,7 +7521,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1523.0,
-   "p_home": 0.7297,
+   "p_home": 0.7282,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -7587,7 +7587,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1421.1,
-   "p_home": 0.9187,
+   "p_home": 0.9145,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -7664,7 +7664,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1494.8,
-   "p_home": 0.7786,
+   "p_home": 0.769,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -7763,7 +7763,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1379.8,
-   "p_home": 0.8241,
+   "p_home": 0.823,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -7807,7 +7807,7 @@
    "home": "Philadelphia 76ers",
    "home_elo": 1552.3,
    "away_elo": 1640.4,
-   "p_home": 0.3453,
+   "p_home": 0.3578,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -7928,7 +7928,7 @@
    "home": "Brooklyn Nets",
    "home_elo": 1421.1,
    "away_elo": 1632.2,
-   "p_home": 0.245,
+   "p_home": 0.2464,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -7994,7 +7994,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1640.4,
-   "p_home": 0.3793,
+   "p_home": 0.3905,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -8159,7 +8159,7 @@
    "home": "Indiana Pacers",
    "home_elo": 1472.3,
    "away_elo": 1640.4,
-   "p_home": 0.2612,
+   "p_home": 0.272,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -8280,7 +8280,7 @@
    "home": "Detroit Pistons",
    "home_elo": 1598.0,
    "away_elo": 1640.4,
-   "p_home": 0.4198,
+   "p_home": 0.4333,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -8291,7 +8291,7 @@
    "home": "Miami Heat",
    "home_elo": 1551.9,
    "away_elo": 1632.2,
-   "p_home": 0.5184,
+   "p_home": 0.5203,
    "pick": "Miami Heat",
    "source": "players"
   },
@@ -8390,7 +8390,7 @@
    "home": "New Orleans Pelicans",
    "home_elo": 1379.8,
    "away_elo": 1632.2,
-   "p_home": 0.3188,
+   "p_home": 0.3205,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -8511,7 +8511,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1463.8,
-   "p_home": 0.8686,
+   "p_home": 0.8621,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -8533,7 +8533,7 @@
    "home": "Indiana Pacers",
    "home_elo": 1472.3,
    "away_elo": 1632.2,
-   "p_home": 0.3184,
+   "p_home": 0.3201,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -8676,7 +8676,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1463.8,
-   "p_home": 0.8412,
+   "p_home": 0.8337,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -8698,7 +8698,7 @@
    "home": "Cleveland Cavaliers",
    "home_elo": 1495.0,
    "away_elo": 1632.2,
-   "p_home": 0.3957,
+   "p_home": 0.3975,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -8742,7 +8742,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1551.9,
-   "p_home": 0.5601,
+   "p_home": 0.5582,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -8797,7 +8797,7 @@
    "home": "Los Angeles Clippers",
    "home_elo": 1388.0,
    "away_elo": 1640.4,
-   "p_home": 0.1942,
+   "p_home": 0.203,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -8962,7 +8962,7 @@
    "home": "Los Angeles Lakers",
    "home_elo": 1579.3,
    "away_elo": 1640.4,
-   "p_home": 0.3968,
+   "p_home": 0.41,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -8984,7 +8984,7 @@
    "home": "New York Knicks",
    "home_elo": 1546.9,
    "away_elo": 1632.2,
-   "p_home": 0.4625,
+   "p_home": 0.4644,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -9160,7 +9160,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1317.6,
-   "p_home": 0.9356,
+   "p_home": 0.9322,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -9248,7 +9248,7 @@
    "home": "Orlando Magic",
    "home_elo": 1523.0,
    "away_elo": 1632.2,
-   "p_home": 0.4023,
+   "p_home": 0.4042,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -9270,7 +9270,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1495.0,
-   "p_home": 0.7108,
+   "p_home": 0.6993,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -9347,7 +9347,7 @@
    "home": "Atlanta Hawks",
    "home_elo": 1543.0,
    "away_elo": 1632.2,
-   "p_home": 0.4495,
+   "p_home": 0.4514,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -9479,7 +9479,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1527.9,
-   "p_home": 0.8051,
+   "p_home": 0.7963,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
@@ -9501,7 +9501,7 @@
    "home": "Boston Celtics",
    "home_elo": 1632.2,
    "away_elo": 1373.4,
-   "p_home": 0.8635,
+   "p_home": 0.8626,
    "pick": "Boston Celtics",
    "source": "players"
   },
@@ -9644,7 +9644,7 @@
    "home": "San Antonio Spurs",
    "home_elo": 1640.4,
    "away_elo": 1538.0,
-   "p_home": 0.7754,
+   "p_home": 0.7657,
    "pick": "San Antonio Spurs",
    "source": "players"
   },
