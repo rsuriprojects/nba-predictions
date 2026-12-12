@@ -407,3 +407,16 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-07,regular,Charlotte Hornets,Toronto Raptors,Toronto Raptors,0.7019,0.7019,111,117,6,Toronto Raptors,True,False,Toronto Raptors,0.6635,True,0.7132
 2026-12-08,regular,Boston Celtics,Atlanta Hawks,Boston Celtics,0.4882,0.5118,111,97,-14,Boston Celtics,True,False,Boston Celtics,0.6426,True,0.4755
 2026-12-08,regular,San Antonio Spurs,Memphis Grizzlies,San Antonio Spurs,0.3212,0.6788,109,91,-18,San Antonio Spurs,True,False,San Antonio Spurs,0.7449,True,0.3379
+2026-12-10,regular,New Orleans Pelicans,Brooklyn Nets,Brooklyn Nets,0.5371,0.5371,116,121,5,Brooklyn Nets,True,False,Brooklyn Nets,0.5109,True,0.5283
+2026-12-10,regular,New York Knicks,Charlotte Hornets,New York Knicks,0.3764,0.6236,114,103,-11,New York Knicks,True,False,New York Knicks,0.6345,True,0.378
+2026-12-10,regular,Portland Trail Blazers,Dallas Mavericks,Portland Trail Blazers,0.4714,0.5286,95,129,34,Dallas Mavericks,False,False,Dallas Mavericks,0.5221,True,0.4305
+2026-12-10,regular,Denver Nuggets,Golden State Warriors,Denver Nuggets,0.4423,0.5577,117,142,25,Golden State Warriors,False,False,Denver Nuggets,0.5183,False,0.4718
+2026-12-10,regular,Houston Rockets,Los Angeles Clippers,Houston Rockets,0.2669,0.7331,127,113,-14,Houston Rockets,True,False,Houston Rockets,0.7661,True,0.2634
+2026-12-10,regular,Utah Jazz,Los Angeles Lakers,Los Angeles Lakers,0.7318,0.7318,120,119,-1,Utah Jazz,False,False,Los Angeles Lakers,0.6771,False,0.8206
+2026-12-10,regular,Cleveland Cavaliers,Miami Heat,Miami Heat,0.5804,0.5804,89,139,50,Miami Heat,True,False,Miami Heat,0.5311,True,0.5844
+2026-12-10,regular,Toronto Raptors,Milwaukee Bucks,Toronto Raptors,0.3619,0.6381,130,119,-11,Toronto Raptors,True,False,Toronto Raptors,0.701,True,0.3438
+2026-12-10,regular,Chicago Bulls,Orlando Magic,Orlando Magic,0.6878,0.6878,106,101,-5,Chicago Bulls,False,False,Orlando Magic,0.7387,False,0.6878
+2026-12-10,regular,Detroit Pistons,Philadelphia 76ers,Philadelphia 76ers,0.5815,0.5815,110,93,-17,Detroit Pistons,False,False,Philadelphia 76ers,0.6464,False,0.515
+2026-12-10,regular,Oklahoma City Thunder,Phoenix Suns,Oklahoma City Thunder,0.4602,0.5398,123,104,-19,Oklahoma City Thunder,True,False,Oklahoma City Thunder,0.5891,True,0.4649
+2026-12-10,regular,Minnesota Timberwolves,Sacramento Kings,Minnesota Timberwolves,0.1971,0.8029,106,109,3,Sacramento Kings,False,False,Minnesota Timberwolves,0.772,False,0.187
+2026-12-10,regular,Indiana Pacers,Washington Wizards,Indiana Pacers,0.3972,0.6028,105,106,1,Washington Wizards,False,False,Indiana Pacers,0.6412,False,0.3991
