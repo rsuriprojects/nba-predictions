@@ -1,0 +1,138 @@
+[
+  {
+    "logged_at_utc": "2026-12-13T05:13:29.863706+00:00",
+    "game_date": "2026-12-13",
+    "season_type": "regular",
+    "away": "New Orleans Pelicans",
+    "home": "Sacramento Kings",
+    "home_elo": 1317.6,
+    "away_elo": 1379.8,
+    "p_home": 0.413,
+    "pick": "New Orleans Pelicans",
+    "source": "players",
+    "p_home_no_inj": 0.4196,
+    "out_away": [
+      "Bennedict Mathurin",
+      "Karlo Matkovic"
+    ],
+    "fav": "New Orleans Pelicans",
+    "fav_ml": -160,
+    "fav_prob": 0.593
+  },
+  {
+    "logged_at_utc": "2026-12-13T05:13:29.863921+00:00",
+    "game_date": "2026-12-13",
+    "season_type": "regular",
+    "away": "Los Angeles Clippers",
+    "home": "San Antonio Spurs",
+    "home_elo": 1640.4,
+    "away_elo": 1388.0,
+    "p_home": 0.8721,
+    "pick": "San Antonio Spurs",
+    "source": "players",
+    "p_home_no_inj": 0.8723,
+    "out_home": [
+      "De'Aaron Fox",
+      "Keldon Johnson"
+    ],
+    "out_away": [
+      "Jordan Miller",
+      "Bradley Beal",
+      "Yanic Konan Niederhauser"
+    ],
+    "fav": "San Antonio Spurs",
+    "fav_ml": -235,
+    "fav_prob": 0.6761
+  },
+  {
+    "logged_at_utc": "2026-12-13T05:13:29.864111+00:00",
+    "game_date": "2026-12-13",
+    "season_type": "regular",
+    "away": "Houston Rockets",
+    "home": "Chicago Bulls",
+    "home_elo": 1436.6,
+    "away_elo": 1634.7,
+    "p_home": 0.2399,
+    "pick": "Houston Rockets",
+    "source": "players",
+    "p_home_no_inj": 0.258,
+    "out_home": [
+      "Norman Powell",
+      "Caleb Wilson"
+    ],
+    "fav": "Houston Rockets",
+    "fav_ml": -450,
+    "fav_prob": 0.7807
+  },
+  {
+    "logged_at_utc": "2026-12-13T05:13:29.864293+00:00",
+    "game_date": "2026-12-13",
+    "season_type": "regular",
+    "away": "Toronto Raptors",
+    "home": "Oklahoma City Thunder",
+    "home_elo": 1559.8,
+    "away_elo": 1516.1,
+    "p_home": 0.645,
+    "pick": "Oklahoma City Thunder",
+    "source": "players",
+    "p_home_no_inj": 0.6456,
+    "out_home": [
+      "Chet Holmgren",
+      "Jalen Williams",
+      "Cason Wallace"
+    ],
+    "out_away": [
+      "Kawhi Leonard"
+    ],
+    "fav": "Oklahoma City Thunder",
+    "fav_ml": -180,
+    "fav_prob": 0.6186
+  },
+  {
+    "logged_at_utc": "2026-12-13T05:13:29.864463+00:00",
+    "game_date": "2026-12-13",
+    "season_type": "regular",
+    "away": "Boston Celtics",
+    "home": "Brooklyn Nets",
+    "home_elo": 1421.1,
+    "away_elo": 1632.2,
+    "p_home": 0.2675,
+    "pick": "Boston Celtics",
+    "source": "players",
+    "p_home_no_inj": 0.2544,
+    "out_home": [
+      "Moritz Wagner",
+      "Nolan Traore",
+      "Grant Nelson"
+    ],
+    "fav": "Boston Celtics",
+    "fav_ml": -324,
+    "fav_prob": 0.7334
+  },
+  {
+    "logged_at_utc": "2026-12-13T05:13:29.864609+00:00",
+    "game_date": "2026-12-13",
+    "season_type": "regular",
+    "away": "Detroit Pistons",
+    "home": "Indiana Pacers",
+    "home_elo": 1472.3,
+    "away_elo": 1598.0,
+    "p_home": 0.489,
+    "pick": "Detroit Pistons",
+    "source": "players",
+    "p_home_no_inj": 0.4152,
+    "out_home": [
+      "Quenton Jackson",
+      "Ben Sheppard"
+    ],
+    "out_away": [
+      "Cade Cunningham",
+      "Jalen Duren",
+      "Paul Reed",
+      "Javonte Green"
+    ],
+    "fav": "Indiana Pacers",
+    "fav_ml": -115,
+    "fav_prob": 0.5143
+  }
+]
