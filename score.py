@@ -6,7 +6,7 @@ apart by the `season_type` column, and reported as two separate records.
 import json, glob, time, os
 import pandas as pd
 
-from nba_source import fetch_preseason
+from nba_source import BR_NAMES, ESPN_ALIAS, _get_json, fetch_preseason
 
 SEASON = int(os.environ.get("SEASON", 2027))
 MONTHS = ["october","november","december","january","february","march","april"]
@@ -52,6 +52,44 @@ for df, season_type in ((res, "regular"), (pre, "preseason")):
             "winner": r.home if r.home_pts > r.away_pts else r.away,
             "season_type": season_type,
         }
+
+# Basketball Reference can take hours to post last night's scores, and the
+# scheduled runs often land before it does. ESPN has finals right away, so any
+# logged regular-season game still missing is looked up there.
+def espn_finals(day):
+    """{(date, home, away): result} for finished regular-season games on `day`."""
+    try:
+        data = _get_json("https://site.api.espn.com/apis/site/v2/sports/basketball/nba/"
+                         f"scoreboard?dates={day.replace('-', '')}")
+    except Exception as e:
+        print(f"  ESPN finals for {day} failed: {e}")
+        return {}
+    out = {}
+    for e in data.get("events", []):
+        if e.get("season", {}).get("type") != 2 or not e["status"]["type"].get("completed"):
+            continue
+        side = {}
+        for c in e["competitions"][0]["competitors"]:
+            name = ESPN_ALIAS.get(c["team"]["displayName"], c["team"]["displayName"])
+            side[c["homeAway"]] = (name, int(c["score"]))
+        (h, hp), (a, ap) = side["home"], side["away"]
+        if h in BR_NAMES and a in BR_NAMES:
+            out[(day, h, a)] = {"home_pts": hp, "away_pts": ap, "winner": h if hp > ap else a,
+                                "season_type": "regular"}
+    return out
+
+missing = set()
+for f in sorted(glob.glob("predictions/*.json")):
+    for p in json.load(open(f)):
+        if p.get("season_type", "regular") == "regular" and (p["game_date"], p["home"], p["away"]) not in actual:
+            missing.add(p["game_date"])
+today_et = str((pd.Timestamp.utcnow() - pd.Timedelta(hours=5)).date())
+for day in sorted(d for d in missing if d <= today_et):
+    found = espn_finals(day)
+    if found:
+        print(f"  {len(found)} finals for {day} from ESPN")
+    for k, v in found.items():
+        actual.setdefault(k, v)
 
 rows = []
 for f in sorted(glob.glob("predictions/*.json")):
