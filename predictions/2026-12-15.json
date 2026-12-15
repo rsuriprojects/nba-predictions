@@ -1,0 +1,51 @@
+[
+  {
+    "logged_at_utc": "2026-12-15T22:11:40.251466+00:00",
+    "game_date": "2026-12-15",
+    "season_type": "regular",
+    "away": "San Antonio Spurs",
+    "home": "Cleveland Cavaliers",
+    "home_elo": 1484.6,
+    "away_elo": 1649.2,
+    "p_home": 0.3399,
+    "pick": "San Antonio Spurs",
+    "source": "players",
+    "p_home_no_inj": 0.3537,
+    "out_home": [
+      "Nae'Qwan Tomlin"
+    ],
+    "out_away": [
+      "De'Aaron Fox",
+      "Keldon Johnson",
+      "Luke Kornet"
+    ],
+    "fav": "San Antonio Spurs",
+    "fav_ml": -220,
+    "fav_prob": 0.6621
+  },
+  {
+    "logged_at_utc": "2026-12-15T22:11:40.251719+00:00",
+    "game_date": "2026-12-15",
+    "season_type": "regular",
+    "away": "Denver Nuggets",
+    "home": "Portland Trail Blazers",
+    "home_elo": 1530.6,
+    "away_elo": 1535.2,
+    "p_home": 0.4655,
+    "pick": "Denver Nuggets",
+    "source": "players",
+    "p_home_no_inj": 0.5448,
+    "out_home": [
+      "Damian Lillard",
+      "Jrue Holiday",
+      "Shaedon Sharpe",
+      "Vit Krejci"
+    ],
+    "out_away": [
+      "Spencer Jones"
+    ],
+    "fav": "Denver Nuggets",
+    "fav_ml": -129,
+    "fav_prob": 0.5399
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "fetched_at_utc": "2026-12-15T22:11:40.456983+00:00",
+  "games": [
+    {
+      "game_date": "2026-12-15",
+      "commence_time": "2026-12-16T01:11:00Z",
+      "away": "San Antonio Spurs",
+      "home": "Cleveland Cavaliers",
+      "fav": "San Antonio Spurs",
+      "fav_ml": -220,
+      "fav_prob": 0.6621,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-15",
+      "commence_time": "2026-12-16T04:10:00Z",
+      "away": "Denver Nuggets",
+      "home": "Portland Trail Blazers",
+      "fav": "Denver Nuggets",
+      "fav_ml": -129,
+      "fav_prob": 0.5399,
+      "books": 9
+    }
+  ]
+}
