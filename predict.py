@@ -146,17 +146,28 @@ def state_before(base_elo, sched, day):
         played = played[played["date"] < day]
     return update_elo(dict(base_elo), played), rest_days(played, day)
 
+# Picks wait for the day's injury news, most of which comes out by late
+# morning: a run before LOCK_HOUR (Eastern) logs nothing, unless a game tips
+# within EARLY_TIP_HOURS and might otherwise be missed (GitHub often starts
+# runs hours late, so the next run may not come in time).
+LOCK_HOUR, EARLY_TIP_HOURS = 11, 3
+
 def predict_day(base_elo, sched, pre, day, backfilled=False, inj=None, now=None, st=None):
     """Picks for `day`. `st` is today's player state (None: Elo only), `inj`
     today's out_today(); `now` (Eastern) skips games that have already tipped off."""
     elo, rest = state_before(base_elo, sched, day)
-    out = []
+    out, held = [], 0
     for slate, season_type in ((games_on(sched, day), "regular"),
                                (games_on(pre, day), "preseason")):
         for g in slate.itertuples():
             if now is not None and pd.notna(getattr(g, "tip", pd.NaT)) and g.tip <= now:
                 print(f"  skipped {g.away} @ {g.home}: already started")
                 continue
+            if now is not None and now < day + pd.Timedelta(hours=LOCK_HOUR):
+                tip = getattr(g, "tip", pd.NaT)
+                if pd.isna(tip) or tip > now + pd.Timedelta(hours=EARLY_TIP_HOURS):
+                    held += 1
+                    continue
             outs = inj if (inj and season_type == "regular") else {}
             rh, ra, p, source = game_prob(elo, rest, g, season_type,
                                           player_gap(st, g.home, g.away, outs))
@@ -184,6 +195,8 @@ def predict_day(base_elo, sched, pre, day, backfilled=False, inj=None, now=None,
                 # existed before it. Flagged so the site can say so.
                 row["backfilled"] = True
             out.append(row)
+    if held:
+        print(f"  holding {held} picks until {LOCK_HOUR}:00 ET, after the morning injury news")
     return out
 
 def add_favorites(rows, odds):
@@ -321,7 +334,7 @@ def main():
     elif logged:
         print(f"all {len(logged)} games on {today.date()} already logged")
     else:
-        print(f"no games on {today.date()}")
+        print(f"no new picks for {today.date()}")
 
     write_upcoming(elo, sched, pre, today, st)
 
