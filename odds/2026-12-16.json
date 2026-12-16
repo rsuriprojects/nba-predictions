@@ -1,0 +1,135 @@
+{
+  "fetched_at_utc": "2026-12-16T16:16:02.368722+00:00",
+  "games": [
+    {
+      "game_date": "2026-12-16",
+      "commence_time": "2026-12-17T00:10:00Z",
+      "away": "Washington Wizards",
+      "home": "Boston Celtics",
+      "fav": "Boston Celtics",
+      "fav_ml": -543,
+      "fav_prob": 0.8136,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-16",
+      "commence_time": "2026-12-17T00:10:00Z",
+      "away": "Los Angeles Clippers",
+      "home": "Charlotte Hornets",
+      "fav": "Charlotte Hornets",
+      "fav_ml": -160,
+      "fav_prob": 0.591,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-16",
+      "commence_time": "2026-12-17T00:10:00Z",
+      "away": "Cleveland Cavaliers",
+      "home": "Orlando Magic",
+      "fav": "Orlando Magic",
+      "fav_ml": -172,
+      "fav_prob": 0.6059,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-16",
+      "commence_time": "2026-12-17T00:10:00Z",
+      "away": "Phoenix Suns",
+      "home": "Detroit Pistons",
+      "fav": "Detroit Pistons",
+      "fav_ml": -200,
+      "fav_prob": 0.6407,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-16",
+      "commence_time": "2026-12-17T00:10:00Z",
+      "away": "Golden State Warriors",
+      "home": "Indiana Pacers",
+      "fav": "Indiana Pacers",
+      "fav_ml": -162,
+      "fav_prob": 0.5983,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-16",
+      "commence_time": "2026-12-17T00:40:00Z",
+      "away": "Dallas Mavericks",
+      "home": "Brooklyn Nets",
+      "fav": "Dallas Mavericks",
+      "fav_ml": -162,
+      "fav_prob": 0.5947,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-16",
+      "commence_time": "2026-12-17T00:40:00Z",
+      "away": "San Antonio Spurs",
+      "home": "Toronto Raptors",
+      "fav": "Toronto Raptors",
+      "fav_ml": -114,
+      "fav_prob": 0.5112,
+      "books": 8
+    },
+    {
+      "game_date": "2026-12-16",
+      "commence_time": "2026-12-17T01:10:00Z",
+      "away": "Utah Jazz",
+      "home": "Chicago Bulls",
+      "fav": "Chicago Bulls",
+      "fav_ml": -112,
+      "fav_prob": 0.5047,
+      "books": 6
+    },
+    {
+      "game_date": "2026-12-16",
+      "commence_time": "2026-12-17T01:10:00Z",
+      "away": "Miami Heat",
+      "home": "Memphis Grizzlies",
+      "fav": "Miami Heat",
+      "fav_ml": -128,
+      "fav_prob": 0.5388,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-16",
+      "commence_time": "2026-12-17T01:10:00Z",
+      "away": "New York Knicks",
+      "home": "New Orleans Pelicans",
+      "fav": "New York Knicks",
+      "fav_ml": -240,
+      "fav_prob": 0.6775,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-16",
+      "commence_time": "2026-12-17T01:10:00Z",
+      "away": "Sacramento Kings",
+      "home": "Oklahoma City Thunder",
+      "fav": "Oklahoma City Thunder",
+      "fav_ml": -700,
+      "fav_prob": 0.8451,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-16",
+      "commence_time": "2026-12-17T01:40:00Z",
+      "away": "Milwaukee Bucks",
+      "home": "Houston Rockets",
+      "fav": "Houston Rockets",
+      "fav_ml": -925,
+      "fav_prob": 0.8667,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-16",
+      "commence_time": "2026-12-17T02:40:00Z",
+      "away": "Los Angeles Lakers",
+      "home": "Minnesota Timberwolves",
+      "fav": "Minnesota Timberwolves",
+      "fav_ml": -155,
+      "fav_prob": 0.5837,
+      "books": 9
+    }
+  ]
+}
