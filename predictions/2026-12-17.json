@@ -1,0 +1,79 @@
+[
+  {
+    "logged_at_utc": "2026-12-17T16:16:11.131477+00:00",
+    "game_date": "2026-12-17",
+    "season_type": "regular",
+    "away": "Portland Trail Blazers",
+    "home": "Indiana Pacers",
+    "home_elo": 1495.1,
+    "away_elo": 1521.6,
+    "p_home": 0.5151,
+    "pick": "Indiana Pacers",
+    "source": "players",
+    "p_home_no_inj": 0.4624,
+    "out_home": [
+      "Quenton Jackson",
+      "Ben Sheppard",
+      "Johnny Furphy"
+    ],
+    "out_away": [
+      "Damian Lillard",
+      "Jrue Holiday",
+      "Shaedon Sharpe",
+      "Vit Krejci"
+    ],
+    "fav": "Portland Trail Blazers",
+    "fav_ml": -132,
+    "fav_prob": 0.5465
+  },
+  {
+    "logged_at_utc": "2026-12-17T16:16:11.131717+00:00",
+    "game_date": "2026-12-17",
+    "season_type": "regular",
+    "away": "Dallas Mavericks",
+    "home": "Philadelphia 76ers",
+    "home_elo": 1522.9,
+    "away_elo": 1505.4,
+    "p_home": 0.6337,
+    "pick": "Philadelphia 76ers",
+    "source": "players",
+    "p_home_no_inj": 0.6625,
+    "out_home": [
+      "Jaylen Brown",
+      "Dean Wade"
+    ],
+    "out_away": [
+      "Dereck Lively II",
+      "P.J. Washington",
+      "Sergio de Larrea"
+    ],
+    "fav": "Philadelphia 76ers",
+    "fav_ml": -315,
+    "fav_prob": 0.731
+  },
+  {
+    "logged_at_utc": "2026-12-17T16:16:11.131900+00:00",
+    "game_date": "2026-12-17",
+    "season_type": "regular",
+    "away": "Atlanta Hawks",
+    "home": "Denver Nuggets",
+    "home_elo": 1544.2,
+    "away_elo": 1533.3,
+    "p_home": 0.6868,
+    "pick": "Denver Nuggets",
+    "source": "players",
+    "p_home_no_inj": 0.6326,
+    "out_home": [
+      "Spencer Jones"
+    ],
+    "out_away": [
+      "Jalen Johnson",
+      "CJ McCollum",
+      "Asa Newell",
+      "Mouhamed Gueye"
+    ],
+    "fav": "Denver Nuggets",
+    "fav_ml": -178,
+    "fav_prob": 0.6173
+  }
+]

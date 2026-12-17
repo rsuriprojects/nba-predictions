@@ -1,0 +1,35 @@
+{
+  "fetched_at_utc": "2026-12-17T16:16:11.483413+00:00",
+  "games": [
+    {
+      "game_date": "2026-12-17",
+      "commence_time": "2026-12-18T00:10:00Z",
+      "away": "Dallas Mavericks",
+      "home": "Philadelphia 76ers",
+      "fav": "Philadelphia 76ers",
+      "fav_ml": -315,
+      "fav_prob": 0.731,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-17",
+      "commence_time": "2026-12-18T00:10:00Z",
+      "away": "Portland Trail Blazers",
+      "home": "Indiana Pacers",
+      "fav": "Portland Trail Blazers",
+      "fav_ml": -132,
+      "fav_prob": 0.5465,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-17",
+      "commence_time": "2026-12-18T02:10:00Z",
+      "away": "Atlanta Hawks",
+      "home": "Denver Nuggets",
+      "fav": "Denver Nuggets",
+      "fav_ml": -178,
+      "fav_prob": 0.6173,
+      "books": 9
+    }
+  ]
+}
