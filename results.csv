@@ -464,3 +464,15 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-17,regular,Atlanta Hawks,Denver Nuggets,Denver Nuggets,0.6868,0.6868,122,115,-7,Atlanta Hawks,False,False,Denver Nuggets,0.6173,False,0.6326
 2026-12-17,regular,Portland Trail Blazers,Indiana Pacers,Indiana Pacers,0.5151,0.5151,108,100,-8,Portland Trail Blazers,False,False,Portland Trail Blazers,0.5465,True,0.4624
 2026-12-17,regular,Dallas Mavericks,Philadelphia 76ers,Philadelphia 76ers,0.6337,0.6337,108,111,3,Philadelphia 76ers,True,False,Philadelphia 76ers,0.731,True,0.6625
+2026-12-18,regular,Utah Jazz,Boston Celtics,Boston Celtics,0.82,0.82,129,144,15,Boston Celtics,True,False,Boston Celtics,0.8277,True,0.8328
+2026-12-18,regular,Orlando Magic,Brooklyn Nets,Orlando Magic,0.447,0.553,101,97,-4,Orlando Magic,True,False,Orlando Magic,0.6209,True,0.4027
+2026-12-18,regular,Oklahoma City Thunder,Charlotte Hornets,Oklahoma City Thunder,0.3334,0.6666,109,121,12,Charlotte Hornets,False,False,Oklahoma City Thunder,0.6084,False,0.3456
+2026-12-18,regular,Cleveland Cavaliers,Detroit Pistons,Detroit Pistons,0.5701,0.5701,109,118,9,Detroit Pistons,True,False,Detroit Pistons,0.5042,True,0.5881
+2026-12-18,regular,Houston Rockets,Memphis Grizzlies,Houston Rockets,0.3974,0.6026,131,104,-27,Houston Rockets,True,False,Houston Rockets,0.6388,True,0.4315
+2026-12-18,regular,Los Angeles Clippers,Miami Heat,Miami Heat,0.7891,0.7891,106,117,11,Miami Heat,True,False,Miami Heat,0.8062,True,0.7891
+2026-12-18,regular,Phoenix Suns,Milwaukee Bucks,Phoenix Suns,0.3815,0.6185,119,113,-6,Phoenix Suns,True,False,Phoenix Suns,0.6806,True,0.3741
+2026-12-18,regular,Los Angeles Lakers,Minnesota Timberwolves,Minnesota Timberwolves,0.5496,0.5496,131,116,-15,Los Angeles Lakers,False,False,Minnesota Timberwolves,0.567,False,0.5448
+2026-12-18,regular,Sacramento Kings,New Orleans Pelicans,New Orleans Pelicans,0.7497,0.7497,123,112,-11,Sacramento Kings,False,False,New Orleans Pelicans,0.7334,False,0.7522
+2026-12-18,regular,Chicago Bulls,San Antonio Spurs,San Antonio Spurs,0.8456,0.8456,111,107,-4,Chicago Bulls,False,False,San Antonio Spurs,0.823,False,0.8468
+2026-12-18,regular,Golden State Warriors,Toronto Raptors,Toronto Raptors,0.5026,0.5026,112,115,3,Toronto Raptors,True,False,Toronto Raptors,0.5077,True,0.5651
+2026-12-18,regular,New York Knicks,Washington Wizards,New York Knicks,0.3008,0.6992,105,108,3,Washington Wizards,False,False,New York Knicks,0.6901,False,0.3188
