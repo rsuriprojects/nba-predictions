@@ -1,0 +1,45 @@
+{
+  "fetched_at_utc": "2026-12-19T16:16:06.070865+00:00",
+  "games": [
+    {
+      "game_date": "2026-12-19",
+      "commence_time": "2026-12-19T23:10:00Z",
+      "away": "Portland Trail Blazers",
+      "home": "Charlotte Hornets",
+      "fav": "Portland Trail Blazers",
+      "fav_ml": -180,
+      "fav_prob": 0.621,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-19",
+      "commence_time": "2026-12-20T00:10:00Z",
+      "away": "Orlando Magic",
+      "home": "Atlanta Hawks",
+      "fav": "Atlanta Hawks",
+      "fav_ml": -184,
+      "fav_prob": 0.6228,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-19",
+      "commence_time": "2026-12-20T01:10:00Z",
+      "away": "Chicago Bulls",
+      "home": "Dallas Mavericks",
+      "fav": "Dallas Mavericks",
+      "fav_ml": -232,
+      "fav_prob": 0.672,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-19",
+      "commence_time": "2026-12-20T02:10:00Z",
+      "away": "Los Angeles Lakers",
+      "home": "Denver Nuggets",
+      "fav": "Denver Nuggets",
+      "fav_ml": -205,
+      "fav_prob": 0.6478,
+      "books": 9
+    }
+  ]
+}

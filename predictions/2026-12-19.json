@@ -1,0 +1,98 @@
+[
+  {
+    "logged_at_utc": "2026-12-19T16:16:05.904840+00:00",
+    "game_date": "2026-12-19",
+    "season_type": "regular",
+    "away": "Portland Trail Blazers",
+    "home": "Charlotte Hornets",
+    "home_elo": 1445.3,
+    "away_elo": 1529.4,
+    "p_home": 0.3924,
+    "pick": "Portland Trail Blazers",
+    "source": "players",
+    "p_home_no_inj": 0.3467,
+    "out_home": [
+      "Kon Knueppel"
+    ],
+    "out_away": [
+      "Damian Lillard",
+      "Jrue Holiday",
+      "Shaedon Sharpe",
+      "Vit Krejci"
+    ],
+    "fav": "Portland Trail Blazers",
+    "fav_ml": -180,
+    "fav_prob": 0.621
+  },
+  {
+    "logged_at_utc": "2026-12-19T16:16:05.905032+00:00",
+    "game_date": "2026-12-19",
+    "season_type": "regular",
+    "away": "Orlando Magic",
+    "home": "Atlanta Hawks",
+    "home_elo": 1541.5,
+    "away_elo": 1537.7,
+    "p_home": 0.6453,
+    "pick": "Atlanta Hawks",
+    "source": "players",
+    "p_home_no_inj": 0.6346,
+    "out_home": [
+      "Jalen Johnson",
+      "CJ McCollum",
+      "Aaron Wiggins",
+      "Asa Newell",
+      "Mouhamed Gueye"
+    ],
+    "out_away": [
+      "Franz Wagner",
+      "Paolo Banchero"
+    ],
+    "fav": "Atlanta Hawks",
+    "fav_ml": -184,
+    "fav_prob": 0.6228
+  },
+  {
+    "logged_at_utc": "2026-12-19T16:16:05.905226+00:00",
+    "game_date": "2026-12-19",
+    "season_type": "regular",
+    "away": "Chicago Bulls",
+    "home": "Dallas Mavericks",
+    "home_elo": 1502.4,
+    "away_elo": 1464.0,
+    "p_home": 0.6851,
+    "pick": "Dallas Mavericks",
+    "source": "players",
+    "p_home_no_inj": 0.6999,
+    "out_home": [
+      "Kyrie Irving",
+      "Dereck Lively II",
+      "P.J. Washington",
+      "Sergio de Larrea"
+    ],
+    "out_away": [
+      "Caleb Wilson"
+    ],
+    "fav": "Dallas Mavericks",
+    "fav_ml": -232,
+    "fav_prob": 0.672
+  },
+  {
+    "logged_at_utc": "2026-12-19T16:16:05.905393+00:00",
+    "game_date": "2026-12-19",
+    "season_type": "regular",
+    "away": "Los Angeles Lakers",
+    "home": "Denver Nuggets",
+    "home_elo": 1536.1,
+    "away_elo": 1599.2,
+    "p_home": 0.5541,
+    "pick": "Denver Nuggets",
+    "source": "players",
+    "p_home_no_inj": 0.5364,
+    "out_home": [
+      "Trevon Brazile"
+    ],
+    "fav": "Denver Nuggets",
+    "fav_ml": -205,
+    "fav_prob": 0.6478
+  }
+]
