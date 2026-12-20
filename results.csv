@@ -479,3 +479,4 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-19,regular,Orlando Magic,Atlanta Hawks,Atlanta Hawks,0.6453,0.6453,91,99,8,Atlanta Hawks,True,False,Atlanta Hawks,0.6228,True,0.6346
 2026-12-19,regular,Portland Trail Blazers,Charlotte Hornets,Portland Trail Blazers,0.3924,0.6076,119,108,-11,Portland Trail Blazers,True,False,Portland Trail Blazers,0.621,True,0.3467
 2026-12-19,regular,Chicago Bulls,Dallas Mavericks,Dallas Mavericks,0.6851,0.6851,107,128,21,Dallas Mavericks,True,False,Dallas Mavericks,0.672,True,0.6999
+2026-12-19,regular,Los Angeles Lakers,Denver Nuggets,Denver Nuggets,0.5541,0.5541,114,106,-8,Los Angeles Lakers,False,False,Denver Nuggets,0.6478,False,0.5364
