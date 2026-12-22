@@ -490,3 +490,11 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-20,regular,Golden State Warriors,Milwaukee Bucks,Golden State Warriors,0.345,0.655,116,101,-15,Golden State Warriors,True,False,Golden State Warriors,0.6245,True,0.3529
 2026-12-20,regular,San Antonio Spurs,New Orleans Pelicans,San Antonio Spurs,0.2357,0.7643,109,96,-13,San Antonio Spurs,True,False,San Antonio Spurs,0.778,True,0.2296
 2026-12-20,regular,Houston Rockets,Toronto Raptors,Houston Rockets,0.3118,0.6882,106,108,2,Toronto Raptors,False,False,Houston Rockets,0.7215,False,0.3574
+2026-12-21,regular,Portland Trail Blazers,Brooklyn Nets,Portland Trail Blazers,0.3445,0.6555,95,112,17,Brooklyn Nets,False,False,Portland Trail Blazers,0.6887,False,0.3445
+2026-12-21,regular,Philadelphia 76ers,Charlotte Hornets,Philadelphia 76ers,0.473,0.527,96,107,11,Charlotte Hornets,False,False,Philadelphia 76ers,0.5338,False,0.425
+2026-12-21,regular,New York Knicks,Cleveland Cavaliers,Cleveland Cavaliers,0.5351,0.5351,100,107,7,Cleveland Cavaliers,True,False,Cleveland Cavaliers,0.5303,True,0.5198
+2026-12-21,regular,Chicago Bulls,Miami Heat,Miami Heat,0.708,0.708,122,128,6,Miami Heat,True,False,Miami Heat,0.704,True,0.6973
+2026-12-21,regular,Phoenix Suns,Minnesota Timberwolves,Minnesota Timberwolves,0.745,0.745,119,113,-6,Phoenix Suns,False,False,Minnesota Timberwolves,0.7346,False,0.7363
+2026-12-21,regular,Memphis Grizzlies,New Orleans Pelicans,Memphis Grizzlies,0.4428,0.5572,102,90,-12,Memphis Grizzlies,True,False,Memphis Grizzlies,0.6232,True,0.4012
+2026-12-21,regular,Sacramento Kings,Orlando Magic,Orlando Magic,0.8194,0.8194,103,136,33,Orlando Magic,True,False,Orlando Magic,0.808,True,0.8495
+2026-12-21,regular,Milwaukee Bucks,San Antonio Spurs,San Antonio Spurs,0.8952,0.8952,103,118,15,San Antonio Spurs,True,False,San Antonio Spurs,0.8689,True,0.9018
