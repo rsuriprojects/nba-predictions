@@ -1,0 +1,82 @@
+[
+  {
+    "logged_at_utc": "2026-12-22T16:16:07.065472+00:00",
+    "game_date": "2026-12-22",
+    "season_type": "regular",
+    "away": "Toronto Raptors",
+    "home": "Washington Wizards",
+    "home_elo": 1376.5,
+    "away_elo": 1503.8,
+    "p_home": 0.4271,
+    "pick": "Toronto Raptors",
+    "source": "players",
+    "p_home_no_inj": 0.38,
+    "out_home": [
+      "Justin Champagnie",
+      "Tristan Vukcevic",
+      "Jamir Watkins"
+    ],
+    "out_away": [
+      "Kawhi Leonard",
+      "Scottie Barnes"
+    ],
+    "fav": "Washington Wizards",
+    "fav_ml": -117,
+    "fav_prob": 0.514
+  },
+  {
+    "logged_at_utc": "2026-12-22T16:16:07.065661+00:00",
+    "game_date": "2026-12-22",
+    "season_type": "regular",
+    "away": "Detroit Pistons",
+    "home": "Oklahoma City Thunder",
+    "home_elo": 1563.4,
+    "away_elo": 1565.7,
+    "p_home": 0.577,
+    "pick": "Oklahoma City Thunder",
+    "source": "players",
+    "p_home_no_inj": 0.5672,
+    "out_home": [
+      "Chet Holmgren",
+      "Jalen Williams",
+      "Ajay Mitchell",
+      "Alex Caruso",
+      "Cason Wallace"
+    ],
+    "out_away": [
+      "Cade Cunningham",
+      "Jalen Duren"
+    ],
+    "fav": "Oklahoma City Thunder",
+    "fav_ml": -124,
+    "fav_prob": 0.53
+  },
+  {
+    "logged_at_utc": "2026-12-22T16:16:07.065794+00:00",
+    "game_date": "2026-12-22",
+    "season_type": "regular",
+    "away": "Dallas Mavericks",
+    "home": "Golden State Warriors",
+    "home_elo": 1493.1,
+    "away_elo": 1510.9,
+    "p_home": 0.5926,
+    "pick": "Golden State Warriors",
+    "source": "players",
+    "p_home_no_inj": 0.5741,
+    "out_home": [
+      "Jimmy Butler III",
+      "Kristaps Porzingis",
+      "Moses Moody",
+      "De'Anthony Melton"
+    ],
+    "out_away": [
+      "Kyrie Irving",
+      "Dereck Lively II",
+      "P.J. Washington",
+      "Sergio de Larrea"
+    ],
+    "fav": "Golden State Warriors",
+    "fav_ml": -145,
+    "fav_prob": 0.5724
+  }
+]
