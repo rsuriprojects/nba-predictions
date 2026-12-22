@@ -493,6 +493,8 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-21,regular,Portland Trail Blazers,Brooklyn Nets,Portland Trail Blazers,0.3445,0.6555,95,112,17,Brooklyn Nets,False,False,Portland Trail Blazers,0.6887,False,0.3445
 2026-12-21,regular,Philadelphia 76ers,Charlotte Hornets,Philadelphia 76ers,0.473,0.527,96,107,11,Charlotte Hornets,False,False,Philadelphia 76ers,0.5338,False,0.425
 2026-12-21,regular,New York Knicks,Cleveland Cavaliers,Cleveland Cavaliers,0.5351,0.5351,100,107,7,Cleveland Cavaliers,True,False,Cleveland Cavaliers,0.5303,True,0.5198
+2026-12-21,regular,Denver Nuggets,Los Angeles Clippers,Denver Nuggets,0.3062,0.6938,126,88,-38,Denver Nuggets,True,False,Denver Nuggets,0.7661,True,0.3128
+2026-12-21,regular,Indiana Pacers,Los Angeles Lakers,Los Angeles Lakers,0.8039,0.8039,108,109,1,Los Angeles Lakers,True,False,Los Angeles Lakers,0.7737,True,0.7725
 2026-12-21,regular,Chicago Bulls,Miami Heat,Miami Heat,0.708,0.708,122,128,6,Miami Heat,True,False,Miami Heat,0.704,True,0.6973
 2026-12-21,regular,Phoenix Suns,Minnesota Timberwolves,Minnesota Timberwolves,0.745,0.745,119,113,-6,Phoenix Suns,False,False,Minnesota Timberwolves,0.7346,False,0.7363
 2026-12-21,regular,Memphis Grizzlies,New Orleans Pelicans,Memphis Grizzlies,0.4428,0.5572,102,90,-12,Memphis Grizzlies,True,False,Memphis Grizzlies,0.6232,True,0.4012
