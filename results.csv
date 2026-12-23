@@ -500,5 +500,6 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-21,regular,Memphis Grizzlies,New Orleans Pelicans,Memphis Grizzlies,0.4428,0.5572,102,90,-12,Memphis Grizzlies,True,False,Memphis Grizzlies,0.6232,True,0.4012
 2026-12-21,regular,Sacramento Kings,Orlando Magic,Orlando Magic,0.8194,0.8194,103,136,33,Orlando Magic,True,False,Orlando Magic,0.808,True,0.8495
 2026-12-21,regular,Milwaukee Bucks,San Antonio Spurs,San Antonio Spurs,0.8952,0.8952,103,118,15,San Antonio Spurs,True,False,San Antonio Spurs,0.8689,True,0.9018
+2026-12-22,regular,Dallas Mavericks,Golden State Warriors,Golden State Warriors,0.5926,0.5926,128,118,-10,Dallas Mavericks,False,False,Golden State Warriors,0.5724,False,0.5741
 2026-12-22,regular,Detroit Pistons,Oklahoma City Thunder,Oklahoma City Thunder,0.577,0.577,127,117,-10,Detroit Pistons,False,False,Oklahoma City Thunder,0.53,False,0.5672
 2026-12-22,regular,Toronto Raptors,Washington Wizards,Toronto Raptors,0.4271,0.5729,102,109,7,Washington Wizards,False,False,Washington Wizards,0.514,True,0.38
