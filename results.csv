@@ -506,6 +506,8 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-23,regular,Detroit Pistons,Atlanta Hawks,Atlanta Hawks,0.5454,0.5454,102,129,27,Atlanta Hawks,True,False,Atlanta Hawks,0.5545,True,0.5345
 2026-12-23,regular,Portland Trail Blazers,Boston Celtics,Boston Celtics,0.7412,0.7412,104,107,3,Boston Celtics,True,False,Boston Celtics,0.7852,True,0.7412
 2026-12-23,regular,San Antonio Spurs,Brooklyn Nets,San Antonio Spurs,0.2299,0.7701,94,90,-4,San Antonio Spurs,True,False,San Antonio Spurs,0.8105,True,0.2289
+2026-12-23,regular,Golden State Warriors,Los Angeles Clippers,Golden State Warriors,0.4304,0.5696,109,114,5,Los Angeles Clippers,False,False,Golden State Warriors,0.6109,False,0.4605
+2026-12-23,regular,Denver Nuggets,Los Angeles Lakers,Los Angeles Lakers,0.6764,0.6764,132,110,-22,Denver Nuggets,False,False,Los Angeles Lakers,0.6084,False,0.6873
 2026-12-23,regular,Toronto Raptors,Memphis Grizzlies,Memphis Grizzlies,0.6938,0.6938,104,141,37,Memphis Grizzlies,True,False,Memphis Grizzlies,0.6993,True,0.6764
 2026-12-23,regular,Chicago Bulls,Miami Heat,Miami Heat,0.7671,0.7671,143,110,-33,Chicago Bulls,False,False,Miami Heat,0.7454,False,0.758
 2026-12-23,regular,Minnesota Timberwolves,Milwaukee Bucks,Minnesota Timberwolves,0.2166,0.7834,104,96,-8,Minnesota Timberwolves,True,False,Minnesota Timberwolves,0.7765,True,0.2435
@@ -513,4 +515,6 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-23,regular,Utah Jazz,New York Knicks,New York Knicks,0.756,0.756,127,114,-13,Utah Jazz,False,False,New York Knicks,0.6847,False,0.7527
 2026-12-23,regular,Charlotte Hornets,Orlando Magic,Orlando Magic,0.63,0.63,129,114,-15,Charlotte Hornets,False,False,Orlando Magic,0.5946,False,0.6672
 2026-12-23,regular,Houston Rockets,Philadelphia 76ers,Houston Rockets,0.3146,0.6854,124,97,-27,Houston Rockets,True,False,Houston Rockets,0.6585,True,0.4067
+2026-12-23,regular,Indiana Pacers,Phoenix Suns,Phoenix Suns,0.6149,0.6149,111,82,-29,Indiana Pacers,False,False,Phoenix Suns,0.5547,False,0.5706
+2026-12-23,regular,Dallas Mavericks,Sacramento Kings,Dallas Mavericks,0.3271,0.6729,117,111,-6,Dallas Mavericks,True,False,Dallas Mavericks,0.7114,True,0.3064
 2026-12-23,regular,Cleveland Cavaliers,Washington Wizards,Cleveland Cavaliers,0.2671,0.7329,125,112,-13,Cleveland Cavaliers,True,False,Cleveland Cavaliers,0.7156,True,0.2671
