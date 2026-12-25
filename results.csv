@@ -518,3 +518,5 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-23,regular,Indiana Pacers,Phoenix Suns,Phoenix Suns,0.6149,0.6149,111,82,-29,Indiana Pacers,False,False,Phoenix Suns,0.5547,False,0.5706
 2026-12-23,regular,Dallas Mavericks,Sacramento Kings,Dallas Mavericks,0.3271,0.6729,117,111,-6,Dallas Mavericks,True,False,Dallas Mavericks,0.7114,True,0.3064
 2026-12-23,regular,Cleveland Cavaliers,Washington Wizards,Cleveland Cavaliers,0.2671,0.7329,125,112,-13,Cleveland Cavaliers,True,False,Cleveland Cavaliers,0.7156,True,0.2671
+2026-12-25,regular,Miami Heat,Boston Celtics,Boston Celtics,0.6781,0.6781,85,131,46,Boston Celtics,True,False,Boston Celtics,0.6682,True,0.6701
+2026-12-25,regular,San Antonio Spurs,New York Knicks,San Antonio Spurs,0.3659,0.6341,93,91,-2,San Antonio Spurs,True,False,San Antonio Spurs,0.6297,True,0.3442
