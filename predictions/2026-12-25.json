@@ -1,0 +1,123 @@
+[
+  {
+    "logged_at_utc": "2026-12-25T16:16:10.462515+00:00",
+    "game_date": "2026-12-25",
+    "season_type": "regular",
+    "away": "San Antonio Spurs",
+    "home": "New York Knicks",
+    "home_elo": 1523.3,
+    "away_elo": 1651.0,
+    "p_home": 0.3659,
+    "pick": "San Antonio Spurs",
+    "source": "players",
+    "p_home_no_inj": 0.3442,
+    "out_home": [
+      "Landry Shamet",
+      "Miles McBride",
+      "Mohamed Diawara"
+    ],
+    "out_away": [
+      "De'Aaron Fox",
+      "Keldon Johnson"
+    ],
+    "fav": "San Antonio Spurs",
+    "fav_ml": -185,
+    "fav_prob": 0.6297
+  },
+  {
+    "logged_at_utc": "2026-12-25T16:16:10.462935+00:00",
+    "game_date": "2026-12-25",
+    "season_type": "regular",
+    "away": "Miami Heat",
+    "home": "Boston Celtics",
+    "home_elo": 1653.0,
+    "away_elo": 1532.7,
+    "p_home": 0.6781,
+    "pick": "Boston Celtics",
+    "source": "players",
+    "p_home_no_inj": 0.6701,
+    "fav": "Boston Celtics",
+    "fav_ml": -230,
+    "fav_prob": 0.6682
+  },
+  {
+    "logged_at_utc": "2026-12-25T16:16:10.463155+00:00",
+    "game_date": "2026-12-25",
+    "season_type": "regular",
+    "away": "Philadelphia 76ers",
+    "home": "Los Angeles Lakers",
+    "home_elo": 1587.8,
+    "away_elo": 1504.1,
+    "p_home": 0.6154,
+    "pick": "Los Angeles Lakers",
+    "source": "players",
+    "p_home_no_inj": 0.6568,
+    "out_home": [
+      "Luka Doncic"
+    ],
+    "out_away": [
+      "Joel Embiid"
+    ],
+    "fav": "Los Angeles Lakers",
+    "fav_ml": -111,
+    "fav_prob": 0.5062
+  },
+  {
+    "logged_at_utc": "2026-12-25T16:16:10.463349+00:00",
+    "game_date": "2026-12-25",
+    "season_type": "regular",
+    "away": "Oklahoma City Thunder",
+    "home": "Minnesota Timberwolves",
+    "home_elo": 1569.6,
+    "away_elo": 1558.4,
+    "p_home": 0.5718,
+    "pick": "Minnesota Timberwolves",
+    "source": "players",
+    "p_home_no_inj": 0.5789,
+    "out_home": [
+      "Anthony Edwards",
+      "Bones Hyland",
+      "Terrence Shannon Jr.",
+      "Joan Beringer",
+      "Donte DiVincenzo"
+    ],
+    "out_away": [
+      "Chet Holmgren",
+      "Jalen Williams",
+      "Ajay Mitchell",
+      "Cason Wallace",
+      "Jaylin Williams"
+    ],
+    "fav": "Minnesota Timberwolves",
+    "fav_ml": -185,
+    "fav_prob": 0.6236
+  },
+  {
+    "logged_at_utc": "2026-12-25T16:16:10.463562+00:00",
+    "game_date": "2026-12-25",
+    "season_type": "regular",
+    "away": "Denver Nuggets",
+    "home": "Golden State Warriors",
+    "home_elo": 1477.4,
+    "away_elo": 1562.6,
+    "p_home": 0.5099,
+    "pick": "Golden State Warriors",
+    "source": "players",
+    "p_home_no_inj": 0.5135,
+    "out_home": [
+      "Jimmy Butler III",
+      "Kristaps Porzingis",
+      "Moses Moody",
+      "De'Anthony Melton",
+      "Draymond Green"
+    ],
+    "out_away": [
+      "DeMar DeRozan",
+      "Trevon Brazile",
+      "Spencer Jones"
+    ],
+    "fav": "Denver Nuggets",
+    "fav_ml": -191,
+    "fav_prob": 0.6346
+  }
+]
