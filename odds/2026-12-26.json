@@ -1,0 +1,85 @@
+{
+  "fetched_at_utc": "2026-12-26T16:16:06.227605+00:00",
+  "games": [
+    {
+      "game_date": "2026-12-26",
+      "commence_time": "2026-12-26T18:10:00Z",
+      "away": "Portland Trail Blazers",
+      "home": "Washington Wizards",
+      "fav": "Portland Trail Blazers",
+      "fav_ml": -232,
+      "fav_prob": 0.6716,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-26",
+      "commence_time": "2026-12-26T20:40:00Z",
+      "away": "Charlotte Hornets",
+      "home": "Atlanta Hawks",
+      "fav": "Atlanta Hawks",
+      "fav_ml": -215,
+      "fav_prob": 0.6581,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-26",
+      "commence_time": "2026-12-26T22:10:00Z",
+      "away": "Indiana Pacers",
+      "home": "Utah Jazz",
+      "fav": "Indiana Pacers",
+      "fav_ml": -148,
+      "fav_prob": 0.5742,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-26",
+      "commence_time": "2026-12-26T23:10:00Z",
+      "away": "New Orleans Pelicans",
+      "home": "Brooklyn Nets",
+      "fav": "Brooklyn Nets",
+      "fav_ml": -135,
+      "fav_prob": 0.5532,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-26",
+      "commence_time": "2026-12-27T00:10:00Z",
+      "away": "Toronto Raptors",
+      "home": "Orlando Magic",
+      "fav": "Orlando Magic",
+      "fav_ml": -165,
+      "fav_prob": 0.5967,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-26",
+      "commence_time": "2026-12-27T01:10:00Z",
+      "away": "Detroit Pistons",
+      "home": "Chicago Bulls",
+      "fav": "Detroit Pistons",
+      "fav_ml": -185,
+      "fav_prob": 0.6253,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-26",
+      "commence_time": "2026-12-27T01:10:00Z",
+      "away": "Phoenix Suns",
+      "home": "Dallas Mavericks",
+      "fav": "Dallas Mavericks",
+      "fav_ml": -145,
+      "fav_prob": 0.5704,
+      "books": 9
+    },
+    {
+      "game_date": "2026-12-26",
+      "commence_time": "2026-12-27T03:40:00Z",
+      "away": "Memphis Grizzlies",
+      "home": "Los Angeles Clippers",
+      "fav": "Memphis Grizzlies",
+      "fav_ml": -366,
+      "fav_prob": 0.7516,
+      "books": 9
+    }
+  ]
+}
