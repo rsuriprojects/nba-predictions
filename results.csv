@@ -524,5 +524,9 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-25,regular,Oklahoma City Thunder,Minnesota Timberwolves,Minnesota Timberwolves,0.5718,0.5718,114,107,-7,Oklahoma City Thunder,False,False,Minnesota Timberwolves,0.6236,False,0.5789
 2026-12-25,regular,San Antonio Spurs,New York Knicks,San Antonio Spurs,0.3659,0.6341,93,91,-2,San Antonio Spurs,True,False,San Antonio Spurs,0.6297,True,0.3442
 2026-12-26,regular,Charlotte Hornets,Atlanta Hawks,Atlanta Hawks,0.6898,0.6898,111,107,-4,Charlotte Hornets,False,False,Atlanta Hawks,0.6581,False,0.6846
+2026-12-26,regular,New Orleans Pelicans,Brooklyn Nets,Brooklyn Nets,0.5818,0.5818,110,113,3,Brooklyn Nets,True,False,Brooklyn Nets,0.5532,True,0.5818
+2026-12-26,regular,Detroit Pistons,Chicago Bulls,Detroit Pistons,0.4525,0.5475,115,106,-9,Detroit Pistons,True,False,Detroit Pistons,0.6253,True,0.4173
+2026-12-26,regular,Phoenix Suns,Dallas Mavericks,Dallas Mavericks,0.6073,0.6073,109,117,8,Dallas Mavericks,True,False,Dallas Mavericks,0.5704,True,0.6151
+2026-12-26,regular,Toronto Raptors,Orlando Magic,Orlando Magic,0.6472,0.6472,84,94,10,Orlando Magic,True,False,Orlando Magic,0.5967,True,0.6329
 2026-12-26,regular,Indiana Pacers,Utah Jazz,Indiana Pacers,0.4894,0.5106,118,114,-4,Indiana Pacers,True,False,Indiana Pacers,0.5742,True,0.4214
 2026-12-26,regular,Portland Trail Blazers,Washington Wizards,Portland Trail Blazers,0.4002,0.5998,113,123,10,Washington Wizards,False,False,Portland Trail Blazers,0.6716,False,0.4002
