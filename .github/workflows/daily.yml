@@ -24,7 +24,13 @@ jobs:
   predict:
     runs-on: ubuntu-latest
     steps:
+      # Check out the branch as it is when this job starts. The default is the
+      # commit from when the run was triggered, so a run that waited its turn
+      # behind another would start from files the first run has since changed
+      # (run #411), and could repeat that day's Odds API call.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-python@v5
         with:
@@ -53,5 +59,5 @@ jobs:
           git add -A
           git diff --staged --quiet && echo "nothing to commit" && exit 0
           git commit -m "predictions $(date -u +%Y-%m-%d)"
-          git pull --rebase || true
+          git pull --rebase
           git push
