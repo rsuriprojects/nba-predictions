@@ -531,4 +531,13 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-26,regular,Toronto Raptors,Orlando Magic,Orlando Magic,0.6472,0.6472,84,94,10,Orlando Magic,True,False,Orlando Magic,0.5967,True,0.6329
 2026-12-26,regular,Indiana Pacers,Utah Jazz,Indiana Pacers,0.4894,0.5106,118,114,-4,Indiana Pacers,True,False,Indiana Pacers,0.5742,True,0.4214
 2026-12-26,regular,Portland Trail Blazers,Washington Wizards,Portland Trail Blazers,0.4002,0.5998,113,123,10,Washington Wizards,False,False,Portland Trail Blazers,0.6716,False,0.4002
+2026-12-27,regular,Washington Wizards,Cleveland Cavaliers,Cleveland Cavaliers,0.8274,0.8274,104,123,19,Cleveland Cavaliers,True,False,Cleveland Cavaliers,0.7981,True,0.8168
+2026-12-27,regular,Indiana Pacers,Denver Nuggets,Denver Nuggets,0.747,0.747,102,125,23,Denver Nuggets,True,False,Denver Nuggets,0.7814,True,0.6726
+2026-12-27,regular,Portland Trail Blazers,Detroit Pistons,Detroit Pistons,0.641,0.641,97,104,7,Detroit Pistons,True,False,Detroit Pistons,0.5539,True,0.6821
+2026-12-27,regular,Minnesota Timberwolves,Golden State Warriors,Minnesota Timberwolves,0.4759,0.5241,104,105,1,Golden State Warriors,False,False,Minnesota Timberwolves,0.522,False,0.4725
 2026-12-27,regular,Oklahoma City Thunder,Houston Rockets,Houston Rockets,0.8181,0.8181,119,102,-17,Oklahoma City Thunder,False,False,Houston Rockets,0.8947,False,0.6589
+2026-12-27,regular,Charlotte Hornets,Miami Heat,Miami Heat,0.7681,0.7681,129,123,-6,Charlotte Hornets,False,False,Miami Heat,0.7651,False,0.7532
+2026-12-27,regular,Brooklyn Nets,New York Knicks,New York Knicks,0.7623,0.7623,106,115,9,New York Knicks,True,False,New York Knicks,0.8064,True,0.7476
+2026-12-27,regular,Milwaukee Bucks,Orlando Magic,Orlando Magic,0.7095,0.7095,92,113,21,Orlando Magic,True,False,Orlando Magic,0.7453,True,0.7495
+2026-12-27,regular,Utah Jazz,Sacramento Kings,Utah Jazz,0.4637,0.5363,122,117,-5,Utah Jazz,True,False,Utah Jazz,0.5623,True,0.4441
+2026-12-27,regular,Atlanta Hawks,San Antonio Spurs,San Antonio Spurs,0.8195,0.8195,96,132,36,San Antonio Spurs,True,False,San Antonio Spurs,0.6644,True,0.803
