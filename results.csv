@@ -536,6 +536,8 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-27,regular,Portland Trail Blazers,Detroit Pistons,Detroit Pistons,0.641,0.641,97,104,7,Detroit Pistons,True,False,Detroit Pistons,0.5539,True,0.6821
 2026-12-27,regular,Minnesota Timberwolves,Golden State Warriors,Minnesota Timberwolves,0.4759,0.5241,104,105,1,Golden State Warriors,False,False,Minnesota Timberwolves,0.522,False,0.4725
 2026-12-27,regular,Oklahoma City Thunder,Houston Rockets,Houston Rockets,0.8181,0.8181,119,102,-17,Oklahoma City Thunder,False,False,Houston Rockets,0.8947,False,0.6589
+2026-12-27,regular,Philadelphia 76ers,Los Angeles Clippers,Philadelphia 76ers,0.3412,0.6588,119,117,-2,Philadelphia 76ers,True,False,Philadelphia 76ers,0.7643,True,0.3016
+2026-12-27,regular,Memphis Grizzlies,Los Angeles Lakers,Los Angeles Lakers,0.6619,0.6619,98,110,12,Los Angeles Lakers,True,False,Los Angeles Lakers,0.5511,True,0.6377
 2026-12-27,regular,Charlotte Hornets,Miami Heat,Miami Heat,0.7681,0.7681,129,123,-6,Charlotte Hornets,False,False,Miami Heat,0.7651,False,0.7532
 2026-12-27,regular,Brooklyn Nets,New York Knicks,New York Knicks,0.7623,0.7623,106,115,9,New York Knicks,True,False,New York Knicks,0.8064,True,0.7476
 2026-12-27,regular,Milwaukee Bucks,Orlando Magic,Orlando Magic,0.7095,0.7095,92,113,21,Orlando Magic,True,False,Orlando Magic,0.7453,True,0.7495
