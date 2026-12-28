@@ -1,0 +1,97 @@
+[
+  {
+    "logged_at_utc": "2026-12-28T16:16:28.207539+00:00",
+    "game_date": "2026-12-28",
+    "season_type": "regular",
+    "away": "New Orleans Pelicans",
+    "home": "Toronto Raptors",
+    "home_elo": 1478.0,
+    "away_elo": 1355.2,
+    "p_home": 0.6024,
+    "pick": "Toronto Raptors",
+    "source": "players",
+    "p_home_no_inj": 0.6489,
+    "out_home": [
+      "Kawhi Leonard",
+      "Scottie Barnes"
+    ],
+    "fav": "Toronto Raptors",
+    "fav_ml": -181,
+    "fav_prob": 0.6171
+  },
+  {
+    "logged_at_utc": "2026-12-28T16:16:28.207685+00:00",
+    "game_date": "2026-12-28",
+    "season_type": "regular",
+    "away": "Cleveland Cavaliers",
+    "home": "Boston Celtics",
+    "home_elo": 1662.5,
+    "away_elo": 1515.1,
+    "p_home": 0.6994,
+    "pick": "Boston Celtics",
+    "source": "players",
+    "p_home_no_inj": 0.7152,
+    "out_away": [
+      "Nae'Qwan Tomlin",
+      "Jaylon Tyson"
+    ],
+    "fav": "Boston Celtics",
+    "fav_ml": -410,
+    "fav_prob": 0.774
+  },
+  {
+    "logged_at_utc": "2026-12-28T16:16:28.207803+00:00",
+    "game_date": "2026-12-28",
+    "season_type": "regular",
+    "away": "Golden State Warriors",
+    "home": "Phoenix Suns",
+    "home_elo": 1482.5,
+    "away_elo": 1474.3,
+    "p_home": 0.6386,
+    "pick": "Phoenix Suns",
+    "source": "players",
+    "p_home_no_inj": 0.5935,
+    "out_home": [
+      "Mark Williams",
+      "Dillon Brooks"
+    ],
+    "out_away": [
+      "Stephen Curry",
+      "Jimmy Butler III",
+      "Kristaps Porzingis",
+      "Moses Moody",
+      "De'Anthony Melton",
+      "Al Horford",
+      "Draymond Green"
+    ],
+    "fav": "Phoenix Suns",
+    "fav_ml": -370,
+    "fav_prob": 0.7541
+  },
+  {
+    "logged_at_utc": "2026-12-28T16:16:28.207945+00:00",
+    "game_date": "2026-12-28",
+    "season_type": "regular",
+    "away": "Minnesota Timberwolves",
+    "home": "Denver Nuggets",
+    "home_elo": 1576.7,
+    "away_elo": 1565.6,
+    "p_home": 0.5879,
+    "pick": "Denver Nuggets",
+    "source": "players",
+    "p_home_no_inj": 0.5413,
+    "out_home": [
+      "DeMar DeRozan",
+      "Trevon Brazile",
+      "Spencer Jones"
+    ],
+    "out_away": [
+      "Anthony Edwards",
+      "Terrence Shannon Jr.",
+      "Joan Beringer"
+    ],
+    "fav": "Denver Nuggets",
+    "fav_ml": -218,
+    "fav_prob": 0.6554
+  }
+]

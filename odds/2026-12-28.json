@@ -1,0 +1,45 @@
+{
+  "fetched_at_utc": "2026-12-28T16:16:28.347105+00:00",
+  "games": [
+    {
+      "game_date": "2026-12-28",
+      "commence_time": "2026-12-29T00:40:00Z",
+      "away": "New Orleans Pelicans",
+      "home": "Toronto Raptors",
+      "fav": "Toronto Raptors",
+      "fav_ml": -181,
+      "fav_prob": 0.6171,
+      "books": 7
+    },
+    {
+      "game_date": "2026-12-28",
+      "commence_time": "2026-12-29T01:10:00Z",
+      "away": "Cleveland Cavaliers",
+      "home": "Boston Celtics",
+      "fav": "Boston Celtics",
+      "fav_ml": -410,
+      "fav_prob": 0.774,
+      "books": 7
+    },
+    {
+      "game_date": "2026-12-28",
+      "commence_time": "2026-12-29T02:10:00Z",
+      "away": "Golden State Warriors",
+      "home": "Phoenix Suns",
+      "fav": "Phoenix Suns",
+      "fav_ml": -370,
+      "fav_prob": 0.7541,
+      "books": 7
+    },
+    {
+      "game_date": "2026-12-28",
+      "commence_time": "2026-12-29T03:40:00Z",
+      "away": "Minnesota Timberwolves",
+      "home": "Denver Nuggets",
+      "fav": "Denver Nuggets",
+      "fav_ml": -218,
+      "fav_prob": 0.6554,
+      "books": 7
+    }
+  ]
+}
