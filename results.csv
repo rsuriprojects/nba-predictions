@@ -543,3 +543,5 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-27,regular,Milwaukee Bucks,Orlando Magic,Orlando Magic,0.7095,0.7095,92,113,21,Orlando Magic,True,False,Orlando Magic,0.7453,True,0.7495
 2026-12-27,regular,Utah Jazz,Sacramento Kings,Utah Jazz,0.4637,0.5363,122,117,-5,Utah Jazz,True,False,Utah Jazz,0.5623,True,0.4441
 2026-12-27,regular,Atlanta Hawks,San Antonio Spurs,San Antonio Spurs,0.8195,0.8195,96,132,36,San Antonio Spurs,True,False,San Antonio Spurs,0.6644,True,0.803
+2026-12-28,regular,Cleveland Cavaliers,Boston Celtics,Boston Celtics,0.6994,0.6994,120,134,14,Boston Celtics,True,False,Boston Celtics,0.774,True,0.7152
+2026-12-28,regular,New Orleans Pelicans,Toronto Raptors,Toronto Raptors,0.6024,0.6024,95,108,13,Toronto Raptors,True,False,Toronto Raptors,0.6171,True,0.6489
