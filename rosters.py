@@ -13,6 +13,8 @@ roster alone beat carrying over last season's Elo, 67.5% vs 67.1%, and 67.1% vs
 66.0% over each team's first 15 games.
 """
 import functools
+import json
+import os
 import time
 
 import numpy as np
@@ -63,21 +65,44 @@ def player_values(season):
             for p in set(v1) | set(v2)}
 
 
+SAVED = "players/rosters_{season}.json"
+
+
 def team_totals(season):
-    """{team: summed player value} for `season`, or {} if the data isn't there."""
-    now, last = fetch_players(season), fetch_players(season - 1)
+    """{team: summed player value} for `season`, or {} if the data isn't there.
+
+    Each full set of totals is saved. If any stats page can't be read later in
+    the season, the last saved totals are used: they barely move from day to
+    day, while last season's teams would miss every offseason trade (Basketball
+    Reference served a page without its table all day on Dec 27, 2026).
+    """
+    path = SAVED.format(season=season)
+    now, last, older = (fetch_players(y) for y in (season, season - 1, season - 2))
+    if (len(now) == 0 or len(last) == 0 or len(older) == 0) and os.path.exists(path):
+        with open(path) as f:
+            saved = json.load(f)
+        print(f"  WARNING: a player stats page was missing; using rosters saved {saved['saved']}")
+        return saved["totals"]
     if len(last) == 0:
         return {}
     if len(now):
         teams = _first_team(now, keep="first")
     else:
         teams = _first_team(last, keep="last")
-        print("  no games played yet; using where each player finished last season")
+        print(f"  no {season} player stats and none saved; "
+              "using where each player finished last season")
     value = player_values(season)
     total = {}
     for player, team in teams.items():
         total[team] = total.get(team, 0) + value.get(player, 0)
-    return total if len(total) >= 25 else {}
+    if len(total) < 25:
+        return {}
+    if len(now) and len(older):
+        with open(path, "w") as f:
+            json.dump({"saved": time.strftime("%Y-%m-%d", time.gmtime()),
+                       "totals": {t: round(float(v), 3) for t, v in sorted(total.items())}},
+                      f, indent=1)
+    return total
 
 
 def roster_z(season):

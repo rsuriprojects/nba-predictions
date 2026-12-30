@@ -37,7 +37,7 @@ jobs:
           python-version: '3.11'
 
       - name: install deps
-        run: pip install pandas numpy lxml html5lib
+        run: pip install pandas numpy lxml html5lib beautifulsoup4
 
       - name: run predictions
         env:
