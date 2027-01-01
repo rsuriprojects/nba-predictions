@@ -567,3 +567,6 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-31,regular,Los Angeles Clippers,Cleveland Cavaliers,Cleveland Cavaliers,0.8092,0.8092,123,135,12,Cleveland Cavaliers,True,False,Cleveland Cavaliers,0.8118,True,0.7871
 2026-12-31,regular,Orlando Magic,Indiana Pacers,Indiana Pacers,0.5629,0.5629,135,110,-25,Orlando Magic,False,False,Indiana Pacers,0.5441,False,0.5603
 2026-12-31,regular,Denver Nuggets,Minnesota Timberwolves,Minnesota Timberwolves,0.5164,0.5164,123,114,-9,Denver Nuggets,False,False,Denver Nuggets,0.5424,True,0.5913
+2026-12-31,regular,Los Angeles Lakers,New Orleans Pelicans,Los Angeles Lakers,0.2416,0.7584,116,111,-5,Los Angeles Lakers,True,False,Los Angeles Lakers,0.8118,True,0.2416
+2026-12-31,regular,Miami Heat,Oklahoma City Thunder,Oklahoma City Thunder,0.6232,0.6232,109,114,5,Oklahoma City Thunder,True,False,Oklahoma City Thunder,0.5461,True,0.6382
+2026-12-31,regular,Brooklyn Nets,Sacramento Kings,Brooklyn Nets,0.3955,0.6045,129,105,-24,Brooklyn Nets,True,False,Brooklyn Nets,0.6368,True,0.3663
