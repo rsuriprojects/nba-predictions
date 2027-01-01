@@ -1,0 +1,143 @@
+[
+  {
+    "logged_at_utc": "2027-01-01T16:16:31.403924+00:00",
+    "game_date": "2027-01-01",
+    "season_type": "regular",
+    "away": "San Antonio Spurs",
+    "home": "Washington Wizards",
+    "home_elo": 1377.0,
+    "away_elo": 1680.0,
+    "p_home": 0.1947,
+    "pick": "San Antonio Spurs",
+    "source": "players",
+    "p_home_no_inj": 0.1921,
+    "out_home": [
+      "Kristaps Porzingis",
+      "Kyshawn George",
+      "Justin Champagnie",
+      "Tristan Vukcevic",
+      "Jamir Watkins"
+    ],
+    "out_away": [
+      "De'Aaron Fox",
+      "Keldon Johnson"
+    ],
+    "fav": "San Antonio Spurs",
+    "fav_ml": -713,
+    "fav_prob": 0.8403
+  },
+  {
+    "logged_at_utc": "2027-01-01T16:16:31.404122+00:00",
+    "game_date": "2027-01-01",
+    "season_type": "regular",
+    "away": "Orlando Magic",
+    "home": "Detroit Pistons",
+    "home_elo": 1575.0,
+    "away_elo": 1534.7,
+    "p_home": 0.7435,
+    "pick": "Detroit Pistons",
+    "source": "players",
+    "p_home_no_inj": 0.7292,
+    "out_home": [
+      "Cade Cunningham",
+      "John Collins"
+    ],
+    "out_away": [
+      "Franz Wagner",
+      "Paolo Banchero",
+      "Goga Bitadze"
+    ],
+    "fav": "Detroit Pistons",
+    "fav_ml": -250,
+    "fav_prob": 0.6925
+  },
+  {
+    "logged_at_utc": "2027-01-01T16:16:31.404291+00:00",
+    "game_date": "2027-01-01",
+    "season_type": "regular",
+    "away": "Los Angeles Clippers",
+    "home": "Toronto Raptors",
+    "home_elo": 1486.5,
+    "away_elo": 1348.2,
+    "p_home": 0.7088,
+    "pick": "Toronto Raptors",
+    "source": "players",
+    "p_home_no_inj": 0.747,
+    "out_home": [
+      "Kawhi Leonard",
+      "Scottie Barnes"
+    ],
+    "out_away": [
+      "Jordan Miller",
+      "Bradley Beal"
+    ],
+    "fav": "Toronto Raptors",
+    "fav_ml": -395,
+    "fav_prob": 0.7646
+  },
+  {
+    "logged_at_utc": "2027-01-01T16:16:31.404444+00:00",
+    "game_date": "2027-01-01",
+    "season_type": "regular",
+    "away": "Philadelphia 76ers",
+    "home": "Milwaukee Bucks",
+    "home_elo": 1332.4,
+    "away_elo": 1532.4,
+    "p_home": 0.1972,
+    "pick": "Philadelphia 76ers",
+    "source": "players",
+    "p_home_no_inj": 0.2059,
+    "out_home": [
+      "Jaime Jaquez Jr.",
+      "Kyle Kuzma",
+      "Myles Turner"
+    ],
+    "fav": "Philadelphia 76ers",
+    "fav_ml": -700,
+    "fav_prob": 0.8421
+  },
+  {
+    "logged_at_utc": "2027-01-01T16:16:31.404587+00:00",
+    "game_date": "2027-01-01",
+    "season_type": "regular",
+    "away": "Dallas Mavericks",
+    "home": "Houston Rockets",
+    "home_elo": 1606.7,
+    "away_elo": 1535.4,
+    "p_home": 0.7159,
+    "pick": "Houston Rockets",
+    "source": "players",
+    "p_home_no_inj": 0.7049,
+    "out_away": [
+      "Kyrie Irving",
+      "Dereck Lively II",
+      "P.J. Washington"
+    ],
+    "fav": "Houston Rockets",
+    "fav_ml": -750,
+    "fav_prob": 0.8477
+  },
+  {
+    "logged_at_utc": "2027-01-01T16:16:31.404713+00:00",
+    "game_date": "2027-01-01",
+    "season_type": "regular",
+    "away": "Boston Celtics",
+    "home": "Utah Jazz",
+    "home_elo": 1398.1,
+    "away_elo": 1672.2,
+    "p_home": 0.2611,
+    "pick": "Boston Celtics",
+    "source": "players",
+    "p_home_no_inj": 0.2574,
+    "out_home": [
+      "Jaxson Hayes",
+      "Jusuf Nurkic",
+      "Darryn Peterson",
+      "Ace Bailey",
+      "Josh Green"
+    ],
+    "fav": "Boston Celtics",
+    "fav_ml": -360,
+    "fav_prob": 0.7506
+  }
+]

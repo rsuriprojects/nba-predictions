@@ -1,0 +1,65 @@
+{
+  "fetched_at_utc": "2027-01-01T16:16:31.529637+00:00",
+  "games": [
+    {
+      "game_date": "2027-01-01",
+      "commence_time": "2027-01-01T22:10:00Z",
+      "away": "San Antonio Spurs",
+      "home": "Washington Wizards",
+      "fav": "San Antonio Spurs",
+      "fav_ml": -713,
+      "fav_prob": 0.8403,
+      "books": 9
+    },
+    {
+      "game_date": "2027-01-01",
+      "commence_time": "2027-01-02T00:40:00Z",
+      "away": "Orlando Magic",
+      "home": "Detroit Pistons",
+      "fav": "Detroit Pistons",
+      "fav_ml": -250,
+      "fav_prob": 0.6925,
+      "books": 9
+    },
+    {
+      "game_date": "2027-01-01",
+      "commence_time": "2027-01-02T00:40:00Z",
+      "away": "Los Angeles Clippers",
+      "home": "Toronto Raptors",
+      "fav": "Toronto Raptors",
+      "fav_ml": -395,
+      "fav_prob": 0.7646,
+      "books": 9
+    },
+    {
+      "game_date": "2027-01-01",
+      "commence_time": "2027-01-02T01:10:00Z",
+      "away": "Philadelphia 76ers",
+      "home": "Milwaukee Bucks",
+      "fav": "Philadelphia 76ers",
+      "fav_ml": -700,
+      "fav_prob": 0.8421,
+      "books": 9
+    },
+    {
+      "game_date": "2027-01-01",
+      "commence_time": "2027-01-02T01:40:00Z",
+      "away": "Dallas Mavericks",
+      "home": "Houston Rockets",
+      "fav": "Houston Rockets",
+      "fav_ml": -750,
+      "fav_prob": 0.8477,
+      "books": 9
+    },
+    {
+      "game_date": "2027-01-01",
+      "commence_time": "2027-01-02T02:40:00Z",
+      "away": "Boston Celtics",
+      "home": "Utah Jazz",
+      "fav": "Boston Celtics",
+      "fav_ml": -360,
+      "fav_prob": 0.7506,
+      "books": 9
+    }
+  ]
+}
