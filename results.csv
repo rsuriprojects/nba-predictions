@@ -575,4 +575,5 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2027-01-01,regular,Dallas Mavericks,Houston Rockets,Houston Rockets,0.7159,0.7159,114,104,-10,Dallas Mavericks,False,False,Houston Rockets,0.8477,False,0.7049
 2027-01-01,regular,Philadelphia 76ers,Milwaukee Bucks,Philadelphia 76ers,0.1972,0.8028,113,101,-12,Philadelphia 76ers,True,False,Philadelphia 76ers,0.8421,True,0.2059
 2027-01-01,regular,Los Angeles Clippers,Toronto Raptors,Toronto Raptors,0.7088,0.7088,95,130,35,Toronto Raptors,True,False,Toronto Raptors,0.7646,True,0.747
+2027-01-01,regular,Boston Celtics,Utah Jazz,Boston Celtics,0.2611,0.7389,121,107,-14,Boston Celtics,True,False,Boston Celtics,0.7506,True,0.2574
 2027-01-01,regular,San Antonio Spurs,Washington Wizards,San Antonio Spurs,0.1947,0.8053,120,101,-19,San Antonio Spurs,True,False,San Antonio Spurs,0.8403,True,0.1921
