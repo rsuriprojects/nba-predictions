@@ -571,3 +571,4 @@ game_date,season_type,away,home,pick,p_home,conf,away_pts,home_pts,margin,winner
 2026-12-31,regular,Miami Heat,Oklahoma City Thunder,Oklahoma City Thunder,0.6232,0.6232,109,114,5,Oklahoma City Thunder,True,False,Oklahoma City Thunder,0.5461,True,0.6382
 2026-12-31,regular,New York Knicks,Phoenix Suns,New York Knicks,0.4775,0.5225,102,121,19,Phoenix Suns,False,False,New York Knicks,0.5517,False,0.4906
 2026-12-31,regular,Brooklyn Nets,Sacramento Kings,Brooklyn Nets,0.3955,0.6045,129,105,-24,Brooklyn Nets,True,False,Brooklyn Nets,0.6368,True,0.3663
+2027-01-01,regular,San Antonio Spurs,Washington Wizards,San Antonio Spurs,0.1947,0.8053,120,101,-19,San Antonio Spurs,True,False,San Antonio Spurs,0.8403,True,0.1921
